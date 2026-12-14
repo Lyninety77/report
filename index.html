@@ -1,0 +1,1342 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>李彭可悦 ｜ 品牌策划 · 新媒体 · 影视</title>
+<meta name="description" content="李彭可悦，2027 届网络与新媒体本科。20 个中高端餐饮及连锁品牌全案、5 人新媒体团队、37 篇新华社稿件。">
+<meta name="theme-color" content="#F2ECDF">
+<meta property="og:type" content="website">
+<meta property="og:title" content="李彭可悦 ｜ 品牌策划 · 新媒体 · 影视">
+<meta property="og:description" content="把生意翻译成内容，把内容做成生意。">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<noscript><style>.rv{{opacity:1;transform:none}}.card__media.is-empty{{background:#E9E1D1}}</style></noscript>
+<style>
+/* ============================================================
+   李彭可悦 · 作品集（单页版）
+   风格：米色复古极简 / 大留白 / 大字标题 / 卡片 + 弹窗
+   ============================================================ */
+
+:root{
+  --paper:#F2ECDF;
+  --paper-2:#FAF5EB;
+  --paper-3:#E9E1D1;
+  --ink:#1A1611;
+  --ink-soft:#4B4237;
+  --muted:#8B7F6E;
+  --line:#DDD2BE;
+  --accent:#9C4A2B;
+  --olive:#5E6A4F;
+
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC","SimSun",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+
+  --max:1160px;
+  --gut:clamp(20px,5vw,48px);
+  --gap:clamp(72px,9vw,140px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{
+  margin:0;
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.9;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+body.is-locked{overflow:hidden;}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ul{margin:0;}
+ul{padding:0;list-style:none;}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
+::selection{background:var(--ink);color:var(--paper);}
+
+/* ---------- 布局 ---------- */
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gut);}
+.sec{padding-block:var(--gap);}
+.sec--tight{padding-block:clamp(48px,6vw,84px);}
+.hairline{height:1px;background:var(--line);border:0;margin:0;}
+
+/* ---------- 字 ---------- */
+.eyebrow{
+  font-family:var(--sans);
+  font-size:10.5px;font-weight:600;
+  letter-spacing:.26em;text-transform:uppercase;
+  color:var(--muted);
+}
+.display{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(2.3rem,6.4vw,5rem);
+  line-height:1.14;
+  letter-spacing:-.012em;
+}
+.h2{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(1.75rem,3.4vw,2.9rem);
+  line-height:1.25;letter-spacing:.005em;
+}
+.h3{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(1.1rem,1.6vw,1.32rem);
+  line-height:1.45;
+}
+.lead{
+  font-size:clamp(1rem,1.25vw,1.15rem);
+  line-height:1.95;color:var(--ink-soft);
+  letter-spacing:.01em;
+}
+.body{color:var(--ink-soft);font-size:15.5px;line-height:1.95;}
+.small{font-size:13px;color:var(--muted);letter-spacing:.04em;}
+.num{font-family:var(--serif);font-variant-numeric:oldstyle-nums;letter-spacing:.02em;}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:fixed;inset:0 0 auto 0;z-index:60;
+  height:60px;display:flex;align-items:center;
+  background:rgba(242,236,223,.82);
+  -webkit-backdrop-filter:saturate(140%) blur(14px);
+  backdrop-filter:saturate(140%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .4s var(--ease),background .4s var(--ease);
+}
+.topbar.on{border-bottom-color:var(--line);}
+.topbar__in{
+  width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gut);
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{display:flex;align-items:baseline;gap:10px;}
+.brand b{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.06em;}
+.brand span{font-size:9.5px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);}
+.nav a{
+  font-size:12.5px;letter-spacing:.14em;color:var(--ink-soft);
+  padding-block:6px;position:relative;transition:color .25s;
+}
+.nav a:hover{color:var(--ink);}
+.nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;
+  background:currentColor;transform:scaleX(0);transform-origin:left;
+  transition:transform .35s var(--ease);
+}
+.nav a:hover::after{transform:scaleX(1);}
+
+/* ---------- Hero ---------- */
+.hero{padding-top:clamp(120px,18vh,210px);padding-bottom:clamp(60px,8vw,110px);}
+.hero__eyebrow{margin-bottom:clamp(24px,3vw,38px);}
+.hero .display{max-width:none;font-size:clamp(2.1rem,5.6vw,4.7rem);}
+.hero__lead{margin-top:clamp(26px,3.4vw,40px);max-width:42ch;}
+.hero__meta{
+  display:flex;flex-wrap:wrap;gap:0;
+  margin-top:clamp(46px,6vw,80px);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.hero__meta div{
+  padding:18px 0;flex:1 1 0;min-width:150px;
+  border-right:1px solid var(--line);padding-right:22px;
+}
+.hero__meta div:last-child{border-right:0;}
+.hero__meta div+div{padding-left:22px;}
+.hero__meta dt{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+.hero__meta dd{margin:4px 0 0;font-size:14px;font-weight:500;color:var(--ink);}
+
+/* ---------- 区块标题 ---------- */
+.sechead{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:20px 40px;flex-wrap:wrap;
+  padding-bottom:18px;border-bottom:1px solid var(--line);
+  margin-bottom:clamp(34px,4.4vw,60px);
+}
+.sechead__t .h2{margin-top:12px;}
+.sechead__n{font-size:11px;letter-spacing:.22em;color:var(--muted);}
+
+/* ---------- 首屏：文字 + 照片 ---------- */
+.hero__grid{
+  display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,44px);
+  align-items:end;
+}
+@media(min-width:900px){
+  .hero__grid{grid-template-columns:minmax(0,1fr) 250px;gap:clamp(32px,4vw,56px);}
+}
+.hero__text{min-width:0;}
+.hero__photo{
+  justify-self:end;align-self:end;width:100%;max-width:250px;
+  border:1px solid var(--line);background:var(--paper-2);padding:9px;
+}
+.hero__photo img{
+  width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;
+}
+
+/* 优势分点 */
+.adv{margin-top:clamp(26px,3.2vw,38px);border-top:1px solid var(--line);}
+.adv li{
+  display:grid;grid-template-columns:82px 1fr;gap:16px;
+  padding:13px 0;border-bottom:1px solid var(--line);
+  font-size:14px;line-height:1.85;color:var(--ink-soft);
+}
+.adv b{font-family:var(--serif);font-weight:600;font-size:14px;color:var(--ink);letter-spacing:.02em;}
+@media(max-width:899px){
+  .hero__photo{justify-self:center;max-width:210px;}
+}
+@media(max-width:560px){
+  .adv li{grid-template-columns:1fr;gap:4px;padding:12px 0;}
+}
+
+/* ---------- 重点策划案 ---------- */
+.feat{
+  display:grid;grid-template-columns:1fr;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:3px;
+  overflow:hidden;cursor:pointer;
+  transition:transform .5s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease);
+}
+@media(min-width:900px){.feat{grid-template-columns:1.15fr 1fr;}}
+.feat:hover{transform:translateY(-3px);border-color:#C9BCA4;box-shadow:0 22px 50px -34px rgba(50,38,22,.55);}
+.feat:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.feat__media{
+  position:relative;aspect-ratio:16/9;background:var(--paper-3);overflow:hidden;
+}
+.feat__media img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform 1s var(--ease);
+}
+.feat:hover .feat__media img{transform:scale(1.035);}
+@media(min-width:900px){
+  /* 覆盖上面的 16:9：桌面端让图片撑满整行高度 */
+  .feat__media{aspect-ratio:auto;height:100%;min-height:330px;}
+}
+.feat__body{
+  padding:clamp(22px,2.8vw,38px);display:flex;flex-direction:column;
+  gap:14px;justify-content:center;
+}
+.feat__tag{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);}
+.feat__title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.35rem,2.3vw,1.8rem);line-height:1.35;
+}
+.feat__desc{font-size:14px;line-height:1.9;color:var(--ink-soft);}
+.feat__stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:var(--line);border:1px solid var(--line);margin-top:4px;
+}
+.feat__stats div{background:var(--paper-2);padding:12px 14px;}
+.feat__stats b{display:block;font-family:var(--serif);font-weight:600;font-size:1.3rem;line-height:1.1;}
+.feat__stats b small{font-size:.5em;margin-left:2px;font-weight:500;}
+.feat__stats span{display:block;margin-top:7px;font-size:11px;letter-spacing:.04em;color:var(--muted);}
+
+/* ---------- 其余项目索引 ---------- */
+.more{margin-top:clamp(40px,5vw,64px);}
+.more__label{
+  font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--muted);padding-bottom:14px;border-bottom:1px solid var(--line);
+}
+.idx li{border-bottom:1px solid var(--line);}
+.idx__row{
+  width:100%;display:grid;grid-template-columns:auto 1fr auto auto auto;
+  gap:6px 16px;align-items:baseline;padding:17px 0;text-align:left;
+  transition:padding-left .3s var(--ease);
+}
+.idx__row:hover{padding-left:8px;}
+.idx__row:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.idx__dot{
+  width:5px;height:5px;border-radius:50%;background:var(--accent);
+  align-self:center;flex:none;
+}
+.idx__title{font-family:var(--serif);font-weight:600;font-size:1.02rem;letter-spacing:.01em;}
+.idx__tag{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.idx__date{font-size:11px;letter-spacing:.04em;color:var(--muted);}
+.idx__arrow{font-size:13px;color:var(--muted);transition:transform .3s var(--ease),color .3s;}
+.idx__row:hover .idx__arrow{color:var(--ink);transform:translate(2px,-2px);}
+@media(max-width:640px){
+  .idx__row{grid-template-columns:auto 1fr auto;}
+  .idx__tag,.idx__date{display:none;}
+}
+
+/* ---------- 作品卡片 ---------- */
+.cards{
+  display:grid;grid-template-columns:1fr;
+  gap:clamp(20px,2.6vw,32px);
+}
+@media(min-width:820px){.cards{grid-template-columns:1fr 1fr;}}
+
+.card{
+  position:relative;display:flex;flex-direction:column;
+  background:var(--paper-2);
+  border:1px solid var(--line);
+  border-radius:3px;
+  overflow:hidden;text-align:left;
+  transition:transform .5s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease);
+}
+.card:hover{transform:translateY(-4px);border-color:#C9BCA4;box-shadow:0 18px 40px -28px rgba(50,38,22,.5);}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.card__media{
+  position:relative;aspect-ratio:16/9;background:var(--paper-3);
+  overflow:hidden;
+}
+.card__media img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform 1s var(--ease);
+}
+.card:hover .card__media img{transform:scale(1.035);}
+.card__media.is-empty{display:grid;place-items:center;}
+.card__media.is-empty::before{
+  content:"";position:absolute;inset:14px;border:1px dashed #CBBFA8;border-radius:2px;
+}
+.card__empty{position:relative;font-size:11.5px;letter-spacing:.16em;color:#A99C86;text-transform:uppercase;}
+.card__body{padding:clamp(18px,2.2vw,26px);display:flex;flex-direction:column;gap:10px;flex:1;}
+.card__top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;}
+.card__tag{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);}
+.card__date{font-size:11px;letter-spacing:.08em;color:var(--muted);}
+.card__title{font-family:var(--serif);font-weight:600;font-size:clamp(1.12rem,1.6vw,1.3rem);line-height:1.4;}
+.card__desc{font-size:13.5px;line-height:1.85;color:var(--ink-soft);}
+.card__more{
+  margin-top:auto;padding-top:12px;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  display:flex;align-items:center;gap:8px;transition:color .3s;
+}
+.card:hover .card__more{color:var(--ink);}
+.card__more i{
+  display:inline-block;width:18px;height:1px;background:currentColor;
+  transition:width .35s var(--ease);
+}
+.card:hover .card__more i{width:30px;}
+
+/* ---------- 能力 ---------- */
+.caps{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border-block:1px solid var(--line);}
+@media(min-width:860px){.caps{grid-template-columns:repeat(3,1fr);}}
+.cap{background:var(--paper);padding:clamp(26px,3vw,40px) clamp(22px,2.4vw,32px);}
+.cap__n{font-family:var(--serif);font-size:12px;letter-spacing:.2em;color:var(--accent);}
+.cap__t{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:12px 0 12px;}
+.cap__p{font-size:14.5px;line-height:1.95;color:var(--ink-soft);}
+.cap__tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+.tag{
+  font-size:10.5px;letter-spacing:.1em;color:var(--muted);
+  border:1px solid var(--line);border-radius:2px;padding:4px 9px;
+}
+
+/* ---------- 履历 ---------- */
+.tl{border-top:1px solid var(--line);}
+.tl__row{
+  display:grid;grid-template-columns:1fr;gap:6px;
+  padding-block:20px;border-bottom:1px solid var(--line);
+}
+@media(min-width:760px){.tl__row{grid-template-columns:160px 1fr;gap:28px;align-items:baseline;}}
+.tl__date{font-size:12px;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.tl__main{font-size:15px;}
+.tl__org{font-weight:600;}
+.tl__role{color:var(--muted);margin-left:10px;font-size:13.5px;}
+.tl__note{display:block;margin-top:5px;font-size:13px;color:var(--ink-soft);line-height:1.8;}
+
+/* ---------- 联系 ---------- */
+.contact{text-align:left;}
+.contact .display{margin:14px 0 0;max-width:22ch;}
+.mail{
+  display:inline-block;margin-top:clamp(26px,3.4vw,40px);
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.25rem,3vw,2.1rem);letter-spacing:.01em;
+  border-bottom:1px solid var(--line);padding-bottom:4px;
+  transition:border-color .3s;
+}
+.mail:hover{border-bottom-color:var(--ink);}
+.clinks{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;}
+.clinks a,.clinks span{font-size:12.5px;letter-spacing:.1em;color:var(--muted);}
+.clinks a{border-bottom:1px solid transparent;transition:all .25s;}
+.clinks a:hover{color:var(--ink);border-bottom-color:var(--ink);}
+
+/* ---------- 页脚 ---------- */
+.foot{border-top:1px solid var(--line);padding-block:26px 34px;}
+.foot__in{
+  display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;
+  font-size:11.5px;letter-spacing:.08em;color:var(--muted);
+}
+
+/* ---------- 弹窗 ---------- */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;
+  padding:clamp(0px,3vh,40px) clamp(0px,3vw,40px);
+  background:rgba(26,22,17,.52);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.modal[data-open="true"]{display:flex;align-items:center;justify-content:center;}
+.modal__panel{
+  position:relative;width:100%;max-width:1020px;max-height:92vh;
+  background:var(--paper-2);border:1px solid #CFC3AC;border-radius:4px;
+  overflow-y:auto;overscroll-behavior:contain;
+  box-shadow:0 40px 80px -40px rgba(20,15,8,.6);
+}
+.modal__close{
+  position:sticky;top:0;float:right;margin:14px 14px -58px 0;z-index:5;
+  width:38px;height:38px;border-radius:50%;
+  background:rgba(250,245,235,.9);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:16px;line-height:1;
+  transition:background .25s,transform .25s;
+}
+.modal__close:hover{background:#fff;transform:rotate(90deg);}
+.modal__head{padding:clamp(26px,3.4vw,44px) clamp(22px,3.4vw,44px) 0;}
+.modal__tag{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);}
+.modal__title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.5rem,3.2vw,2.4rem);line-height:1.3;
+  margin:12px 0 0;padding-right:44px;
+}
+.modal__summary{margin-top:14px;font-size:14.5px;line-height:1.9;color:var(--ink-soft);max-width:72ch;text-wrap:pretty;}
+
+/* 轮播 */
+.car{
+  position:relative;margin-top:clamp(20px,2.6vw,30px);
+  background:var(--paper-3);border-block:1px solid var(--line);
+}
+.car__track{
+  display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;-ms-overflow-style:none;
+  -webkit-overflow-scrolling:touch;
+}
+.car__track::-webkit-scrollbar{display:none;}
+.slide{
+  flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;
+  aspect-ratio:16/9;display:grid;place-items:center;
+}
+.slide img{width:100%;height:100%;object-fit:contain;}
+.slide--empty{
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#A99C86;
+  background:
+    repeating-linear-gradient(45deg,transparent 0 10px,rgba(160,146,122,.10) 10px 20px);
+}
+.car__btn{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:42px;height:42px;border-radius:50%;
+  background:rgba(250,245,235,.92);border:1px solid var(--line);
+  display:grid;place-items:center;z-index:3;
+  transition:background .25s,opacity .25s;
+}
+.car__btn:hover{background:#fff;}
+.car__btn[disabled]{opacity:.32;cursor:default;}
+.car--single .car__btn,.car--single .car__bar{display:none;}
+.car__btn--prev{left:12px;}
+.car__btn--next{right:12px;}
+.car__bar{
+  position:absolute;left:0;right:0;bottom:0;z-index:3;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:10px 14px;
+  background:linear-gradient(to top,rgba(30,24,16,.42),rgba(30,24,16,0));
+  color:#F6F0E4;font-size:11px;letter-spacing:.14em;
+}
+.car__dots{display:flex;gap:6px;}
+.car__dots button{
+  width:16px;height:2px;background:rgba(246,240,228,.42);
+  transition:background .3s,width .3s;
+}
+.car__dots button[aria-current="true"]{background:#F6F0E4;width:26px;}
+
+/* 弹窗正文 */
+.car__cap{
+  padding:12px clamp(22px,3.4vw,44px);
+  font-size:11.5px;letter-spacing:.06em;color:var(--muted);
+  border-bottom:1px solid var(--line);min-height:42px;
+}
+.car__cap:empty{display:none;}
+.modal__meta{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
+  background:var(--line);border-bottom:1px solid var(--line);
+}
+@media(min-width:700px){.modal__meta{grid-template-columns:repeat(4,1fr);}}
+.modal__meta div{background:var(--paper-2);padding:16px clamp(16px,2.4vw,26px);}
+.modal__meta dt{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+.modal__meta dd{margin:5px 0 0;font-size:14px;font-weight:500;}
+.modal__body{padding:clamp(24px,3.2vw,42px) clamp(22px,3.4vw,44px) clamp(30px,4vw,48px);}
+.msec+.msec{margin-top:clamp(26px,3.4vw,38px);}
+.msec h3{
+  font-family:var(--serif);font-size:1.08rem;font-weight:600;
+  padding-bottom:8px;margin-bottom:14px;border-bottom:1px solid var(--line);
+  letter-spacing:.02em;
+}
+.msec p{font-size:14.5px;line-height:1.95;color:var(--ink-soft);max-width:none;text-wrap:pretty;line-break:strict;}
+.msec p+p{margin-top:12px;}
+.mlist li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.95;color:var(--ink-soft);max-width:none;text-wrap:pretty;line-break:strict;}
+.mlist li+li{margin-top:10px;}
+.mlist li::before{
+  content:"";position:absolute;left:2px;top:.78em;
+  width:4px;height:4px;border-radius:50%;background:var(--accent);
+}
+.mnote{margin-top:12px;font-size:12px;line-height:1.8;color:var(--muted);}
+.mnote.division{margin:0 0 18px;padding:12px 14px;border-left:2px solid var(--accent);background:rgba(156,74,43,.05);font-size:13px;line-height:1.85;}
+.mstats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+@media(min-width:640px){.mstats{grid-template-columns:repeat(3,1fr);}}
+.mstats div{background:var(--paper-2);padding:16px 18px;}
+.mstats b{display:block;font-family:var(--serif);font-weight:600;font-size:1.45rem;line-height:1.1;}
+.mstats b small{font-size:.52em;margin-left:2px;font-weight:500;}
+.mstats span{display:block;margin-top:8px;font-size:11.5px;letter-spacing:.06em;color:var(--muted);}
+.draft-note{
+  margin-top:8px;padding:12px 14px;border-left:2px solid var(--accent);
+  background:rgba(156,74,43,.05);font-size:12.5px;line-height:1.8;color:var(--muted);
+}
+
+/* ---------- 动效 ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .85s var(--ease),transform .85s var(--ease);}
+.rv.in{opacity:1;transform:none;}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .rv{opacity:1;transform:none;transition:none;}
+  *{transition-duration:.001ms!important;}
+}
+
+
+/* ============================================================
+   2026.12 改版：分类 tabs / 更易读的卡片 / 思路时间轴 / 联系页
+   ============================================================ */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(24px,3vw,40px);}
+.tab{
+  font-size:14px;letter-spacing:.04em;padding:9px 20px;border-radius:999px;
+  border:1px solid var(--line);color:var(--ink-soft);background:transparent;
+  transition:all .25s var(--ease);
+}
+.tab:hover{border-color:var(--ink);color:var(--ink);}
+.tab.on{background:var(--ink);color:var(--paper-2);border-color:var(--ink);}
+
+/* 卡片文字加大 */
+.card__client{font-size:13px;letter-spacing:.04em;color:var(--accent);}
+.card__title{font-size:clamp(1.32rem,1.9vw,1.55rem);line-height:1.4;}
+.card__desc{font-size:15px;line-height:1.9;}
+
+/* 能力板块：更大更可视化 */
+.caps__lead{max-width:56ch;margin-bottom:clamp(26px,3vw,40px);}
+.caps{grid-template-columns:1fr;gap:1px;background:var(--line);border-block:1px solid var(--line);}
+@media(min-width:860px){.caps{grid-template-columns:repeat(3,1fr);}}
+.cap{padding:clamp(28px,3.4vw,46px) clamp(22px,2.6vw,36px);}
+.cap__n{
+  font-family:var(--serif);font-weight:600;line-height:1;
+  font-size:clamp(2.2rem,4vw,3.2rem);letter-spacing:0;color:var(--accent);
+  margin-bottom:18px;
+}
+.cap__t{font-size:clamp(1.35rem,2vw,1.75rem);margin:0 0 16px;line-height:1.3;}
+.cap__p{font-size:16.5px;line-height:1.95;}
+.cap__tags{margin-top:20px;}
+
+/* 履历：字体加大加粗 */
+.tl__row{padding-block:24px;}
+.tl__date{font-size:13px;}
+.tl__main{font-size:17px;}
+.tl__org{font-size:17.5px;font-weight:600;}
+.tl__role{font-size:15px;}
+.tl__note{font-size:14.5px;line-height:1.85;margin-top:7px;}
+
+/* 思路：时间轴 */
+.steps{list-style:none;margin:6px 0 0;padding:0;position:relative;}
+.steps li{position:relative;padding-left:48px;padding-bottom:20px;}
+.steps li:last-child{padding-bottom:0;}
+.steps li::before{
+  content:"";position:absolute;left:13px;top:28px;bottom:-2px;width:1px;background:var(--line);
+}
+.steps li:last-child::before{display:none;}
+.steps__n{
+  position:absolute;left:0;top:0;width:27px;height:27px;border-radius:50%;
+  border:1px solid var(--line);background:var(--paper-2);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:11px;color:var(--accent);letter-spacing:.04em;
+}
+.steps__t{display:block;font-size:15.5px;line-height:1.75;color:var(--ink-soft);padding-top:2px;}
+
+
+/* 提案结构 */
+.outline{border-top:1px solid var(--line);}
+.outline li{
+  display:grid;grid-template-columns:175px 1fr;gap:18px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--line);
+}
+.outline b{font-size:14.5px;font-weight:600;color:var(--ink);letter-spacing:.01em;}
+.outline span{font-size:14px;color:var(--ink-soft);line-height:1.75;}
+@media(max-width:640px){.outline li{grid-template-columns:1fr;gap:2px;}}
+
+/* 视频 slide */
+.slide video{width:100%;height:100%;object-fit:contain;background:#000;}
+
+/* 联系页 */
+.contact-grid{display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,60px);align-items:start;}
+@media(min-width:900px){.contact-grid{grid-template-columns:1fr 270px;}}
+#contact .display{font-size:clamp(2rem,5vw,3.5rem);margin-top:16px;}
+.contact__lead{margin-top:22px;max-width:52ch;}
+.crow{margin-top:clamp(26px,3vw,42px);border-top:1px solid var(--ink);}
+.crow li{
+  display:flex;align-items:center;gap:16px;
+  padding:18px 0;border-bottom:1px solid var(--line);font-size:17px;
+}
+.crow__k{width:46px;flex:none;color:var(--muted);font-size:13px;letter-spacing:.08em;}
+.crow__v{flex:1;font-weight:500;letter-spacing:.02em;}
+.crow__copy{
+  margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;font-size:12.5px;color:var(--muted);transition:all .25s;
+}
+.crow__copy:hover{border-color:var(--ink);color:var(--ink);}
+.crow__link{
+  display:flex;align-items:center;justify-content:space-between;width:100%;
+  font-size:17px;font-weight:500;letter-spacing:.01em;
+}
+.crow__arrow{color:var(--muted);}
+.contact__foot{margin-top:18px;}
+.contact__photo{
+  width:100%;max-width:270px;justify-self:end;
+  border:1px solid var(--line);background:var(--paper-2);padding:9px;
+}
+.contact__photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;}
+@media(max-width:899px){.contact__photo{justify-self:start;max-width:210px;}}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:640px){
+  body{font-size:15px;}
+  .nav a{font-size:11.5px;letter-spacing:.1em;}
+  .brand span{display:none;}
+  .hero{padding-top:104px;}
+  .hero__meta{flex-direction:column;}
+  .hero__meta div{border-right:0;border-bottom:1px solid var(--line);padding:14px 0;flex:none;}
+  .hero__meta div+div{padding-left:0;}
+  .hero__meta div:last-child{border-bottom:0;}
+  .car__btn{width:36px;height:36px;}
+  .car__btn--prev{left:8px;}
+  .car__btn--next{right:8px;}
+  .modal{padding:0;}
+  .modal__panel{max-height:100vh;height:100%;border-radius:0;border:0;}
+  .modal__close{position:fixed;top:10px;right:10px;margin:0;float:none;}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#top"><b>李彭可悦</b><span>Portfolio</span></a>
+    <nav class="nav">
+      <a href="#work">作品</a>
+      <a href="#caps">能力</a>
+      <a href="#cv">履历</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow hero__eyebrow rv">Brand Strategy · Content · Film</p>
+        <h1 class="display rv">把生意翻译成内容，<br>把内容做成生意。</h1>
+        <ul class="adv rv">
+          <li><b>全案策划</b><span>主导 20 个中高端餐饮及连锁品牌全案，覆盖 50+ 家门店；从品牌定位、客群拆解到开业节奏与月度复盘，能把方案跟到落地。</span></li>
+          <li><b>内容运营</b><span>带 5 人新媒体团队，小红书矩阵粉丝增长 150%，平均互动率 5.2%，单篇最高打开率 21%。</span></li>
+          <li><b>媒体采写</b><span>新华社广西分社实习记者，独立采写 37 篇稿件，单篇最高阅读 25 万+；纪录片获 NCDA 广西赛区二等奖。</span></li>
+          
+        </ul>
+      </div>
+      <figure class="hero__photo rv">
+        <img src="assets/photo.jpg" alt="李彭可悦">
+      </figure>
+    </div>
+    <dl class="hero__meta rv">
+      <div><dt>Now</dt><dd>广西南宁 · 可接受异地</dd></div>
+      <div><dt>Target</dt><dd>品牌策划 / 市场营销策划</dd></div>
+      <div><dt>Available</dt><dd>可即时实习 · 2027.07 毕业</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============ 作品 ============ -->
+  <section class="sec sec--tight" id="work">
+    <div class="wrap">
+      <div class="sechead rv">
+        <div class="sechead__t">
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="h2">十二个策划案</h2>
+        </div>
+        <p class="sechead__n">01</p>
+      </div>
+      <div class="tabs rv" id="catTabs"></div>
+      <div class="cards" id="cases"></div>
+
+      <div class="more rv">
+        <p class="more__label">其他项目 · 点击查看</p>
+        <ul class="idx" id="morelist"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 能力 ============ -->
+  <section class="sec" id="caps">
+    <div class="wrap">
+      <div class="sechead rv">
+        <div class="sechead__t">
+          <p class="eyebrow">Capabilities</p>
+          <h2 class="h2">从策略到落地，中间不留空</h2>
+        </div>
+        <p class="sechead__n">02</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="lead rv caps__lead">策略定方向、内容做增长、执行保证落地——这三段我都能自己上手。</p>
+      <div class="caps rv" id="capsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 履历 ============ -->
+  <section class="sec" id="cv">
+    <div class="wrap">
+      <div class="sechead rv">
+        <div class="sechead__t">
+          <p class="eyebrow">Experience</p>
+          <h2 class="h2">时间线</h2>
+        </div>
+        <p class="sechead__n">03</p>
+      </div>
+      <p class="lead rv" style="max-width:58ch;margin-bottom:clamp(24px,3vw,36px)">
+        从媒体到综艺现场，再到品牌与新媒体，每一段都留下了可以复用的方法。
+      </p>
+      <div class="tl rv" id="timeline"></div>
+
+      <div class="sechead rv" style="margin-top:clamp(52px,6vw,80px)">
+        <div class="sechead__t">
+          <p class="eyebrow">Awards</p>
+          <h2 class="h2">四个省级奖项</h2>
+        </div>
+      </div>
+      <div class="tl rv" id="awards"></div>
+    </div>
+  </section>
+
+  <!-- ============ 联系 ============ -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact__main">
+          <p class="eyebrow rv">— Ready for the next problem</p>
+          <h2 class="display rv">可立即到岗，<br>期待参与真实业务落地。</h2>
+          <p class="lead rv contact__lead">
+            主投品牌策划 / 市场营销策划，也看新媒体内容运营与影视综艺方向。微信与手机号可直接点击复制。
+          </p>
+          <ul class="crow rv">
+            <li>
+              <span class="crow__k">微信</span>
+              <span class="crow__v">13397884443</span>
+              <button class="crow__copy" type="button" data-copy="13397884443">复制</button>
+            </li>
+            <li>
+              <span class="crow__k">手机</span>
+              <span class="crow__v">13397884443</span>
+              <button class="crow__copy" type="button" data-copy="13397884443">复制</button>
+            </li>
+            <li>
+              <a class="crow__link" href="mailto:1139048552@qq.com">
+                <span>1139048552@qq.com</span><span class="crow__arrow">↗</span>
+              </a>
+            </li>
+            <li>
+              <a class="crow__link" href="assets/files/resume-li-peng-keyue.pdf" target="_blank" rel="noopener">
+                <span>简历 PDF</span><span class="crow__arrow">↗</span>
+              </a>
+            </li>
+          </ul>
+          <p class="small contact__foot rv">广西南宁 · 可接受异地</p>
+        </div>
+        <figure class="contact__photo rv">
+          <img src="assets/photo.jpg" alt="李彭可悦">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© 2026 李彭可悦　·　品牌策划 / 新媒体 / 影视</span>
+    <span>Designed &amp; built for the work itself.</span>
+  </div>
+</footer>
+
+<!-- ============ 弹窗 ============ -->
+<div class="modal" id="modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal__panel" id="panel">
+    <button class="modal__close" id="mClose" aria-label="关闭">✕</button>
+    <div class="modal__head">
+      <p class="modal__tag" id="mTag"></p>
+      <h2 class="modal__title" id="mTitle"></h2>
+      <p class="modal__summary" id="mSummary"></p>
+    </div>
+    <div class="car" id="mCarousel">
+      <div class="car__track" id="mTrack"></div>
+      <button class="car__btn car__btn--prev" id="mPrev" aria-label="上一张">‹</button>
+      <button class="car__btn car__btn--next" id="mNext" aria-label="下一张">›</button>
+      <div class="car__bar">
+        <div class="car__dots" id="mDots"></div>
+        <span class="car__count" id="mCount"></span>
+      </div>
+    </div>
+    <p class="car__cap" id="mCap"></p>
+    <dl class="modal__meta" id="mMeta"></dl>
+    <div class="modal__body" id="mBody"></div>
+  </div>
+</div>
+
+<noscript>
+  <div style="max-width:640px;margin:80px auto;padding:0 24px;font-family:serif;line-height:2">
+    <h2>请开启 JavaScript</h2>
+    <p>本项目卡片与详情需要 JavaScript 才能展开。也可以直接发邮件联系：
+      <a href="mailto:1139048552@qq.com">1139048552@qq.com</a></p>
+  </div>
+</noscript>
+
+<script>
+/* ============================================================
+   内容数据（改文字只需要改这里）
+   images 用本地相对路径；数组为空时弹窗里显示占位块
+   ============================================================ */
+const BASE = "assets/projects/";
+
+const PROJECTS = [
+  /* ================= 分类一：开业全案 ================= */
+  {
+    id:"banyuelou", cover:"assets/projects/banyuelou/p002.webp", kind:"case", cat:"开业全案", tag:"开业全案", date:"2026.10",
+    title:"新派江浙菜 · 新店开业全案", client:"某新派江浙菜品牌",
+    summary:"一家新派江浙菜要开进青浦的新商场：周边同类餐厅密集、客单偏中高。客户要的不是一场开业活动，而是一套从预热到续热的完整节奏。",
+    background:"新店在青浦富绅商业中心，周围同类餐厅多，客单中高，主要做家庭聚餐和商务宴请。开业前要解决两件事：一是让人知道这家店凭什么值得来，二是开业后不能只有一波人流。",
+    approach:[
+      "定场景：用「月下江南」把商务宴请做成可感知的意象",
+      "拆落点：四个品牌内核——新派江浙菜、明档现做、商务私密、河海鲜鲜",
+      "定人群：家庭聚餐 60%、商务宴请 25–30%，资源往「多人聚餐」倾斜",
+      "排节奏：预热期蓄水 → 引爆期四选一活动 → 续热期三档储值"
+    ],
+    did:["品牌定位：一句话定位 + 四个内核落点，落到菜品、空间与服务。","客群画像：四类人群的占比、产品、价格带与渠道打法。","开业三阶段：预热、引爆、续热各自的机制与物料。"],
+    outline:[["品牌定位","新派江浙菜 · 明档现做"],["品牌内核","四个落点"],["客群画像与打法","四类人群与对应打法"],["新店开业活动计划","预热 / 引爆 / 续热"],["平台线上设计及平台推广","点评、抖音、小红书三平台分工"],["开业后营销规划","节点营销与节奏"]],
+    images:["assets/projects/banyuelou/p001.webp","assets/projects/banyuelou/p002.webp","assets/projects/banyuelou/p003.webp","assets/projects/banyuelou/p004.webp","assets/projects/banyuelou/p005.webp","assets/projects/banyuelou/p006.webp","assets/projects/banyuelou/p007.webp","assets/projects/banyuelou/p008.webp","assets/projects/banyuelou/p009.webp","assets/projects/banyuelou/p010.webp","assets/projects/banyuelou/p011.webp","assets/projects/banyuelou/p012.webp","assets/projects/banyuelou/p013.webp","assets/projects/banyuelou/p014.webp","assets/projects/banyuelou/p015.webp","assets/projects/banyuelou/p016.webp","assets/projects/banyuelou/p017.webp","assets/projects/banyuelou/p018.webp","assets/projects/banyuelou/p019.webp","assets/projects/banyuelou/p020.webp","assets/projects/banyuelou/p021.webp","assets/projects/banyuelou/p022.webp","assets/projects/banyuelou/p023.webp","assets/projects/banyuelou/p024.webp","assets/projects/banyuelou/p025.webp","assets/projects/banyuelou/p026.webp","assets/projects/banyuelou/p027.webp","assets/projects/banyuelou/p028.webp","assets/projects/banyuelou/p029.webp","assets/projects/banyuelou/p030.webp","assets/projects/banyuelou/p031.webp","assets/projects/banyuelou/p032.webp","assets/projects/banyuelou/p033.webp","assets/projects/banyuelou/p034.webp","assets/projects/banyuelou/p035.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把预热做得更早。开业前两周才启动社群，而周边客群的决策周期其实更长——至少提前一个月开始蓄水。"
+  },
+  {
+    id:"damingniuji", cover:"assets/projects/damingniuji/p002.webp", kind:"case", cat:"开业全案", tag:"开业全案", date:"2026.11",
+    title:"潮汕牛肉火锅 · 品牌定位与开业节奏", client:"某潮汕牛肉火锅品牌",
+    summary:"潮汕牛肉火锅同质化严重，消费者还不信「现切」。这个案子把「鲜」从一个形容词，做成顾客看得见、查得到的动作。",
+    background:"新品牌开业，赛道里「鲜切」几乎人人都在说，但消费者被冻品冒充坑过——调研里 63% 的人说自己遇到过。卖点不缺，缺的是让人相信的证据。",
+    approach:[
+      "找证据：63% 的人遇过冻品冒充现切，先解决信任",
+      "做记忆：一句话 + 四个记忆点（当日鲜牛 / 拒绝冻肉 / 一锅清汤 / 可验证的鲜）",
+      "定人群：20–40 岁近 60%、朋友聚餐超过 50%",
+      "排节奏：试鲜期 88 折 → 引爆期 3 选 1 代金券 → 续热期转储值"
+    ],
+    did:["品牌定位与数据洞察：点评榜单、竞品与门店经营数据一起看，先找空位。","品牌优势：把卖点收敛成一句话和四个记忆点。","客群定位：四类人群的占比与打法，落到午 / 晚 / 周末三套内容。","开业三阶段：试鲜期、引爆期、续热期的排期与机制。"],
+    outline:[["品牌定位与数据洞察","点评榜单、竞品与门店数据"],["品牌优势","一句话 + 四个记忆点"],["客群定位","四类人群与打法"],["开业提案","三阶段：试鲜 / 引爆 / 续热"],["开业活动","代金券三选一"],["周边竞对分析","同商圈竞品定价与打法"]],
+    images:["assets/projects/damingniuji/p001.webp","assets/projects/damingniuji/p002.webp","assets/projects/damingniuji/p003.webp","assets/projects/damingniuji/p004.webp","assets/projects/damingniuji/p005.webp","assets/projects/damingniuji/p006.webp","assets/projects/damingniuji/p007.webp","assets/projects/damingniuji/p008.webp","assets/projects/damingniuji/p009.webp","assets/projects/damingniuji/p010.webp","assets/projects/damingniuji/p011.webp","assets/projects/damingniuji/p012.webp","assets/projects/damingniuji/p013.webp","assets/projects/damingniuji/p014.webp","assets/projects/damingniuji/p015.webp","assets/projects/damingniuji/p016.webp","assets/projects/damingniuji/p017.webp","assets/projects/damingniuji/p018.webp","assets/projects/damingniuji/p019.webp","assets/projects/damingniuji/p020.webp","assets/projects/damingniuji/p021.webp","assets/projects/damingniuji/p022.webp","assets/projects/damingniuji/p023.webp","assets/projects/damingniuji/p024.webp","assets/projects/damingniuji/p025.webp","assets/projects/damingniuji/p026.webp","assets/projects/damingniuji/p027.webp","assets/projects/damingniuji/p028.webp","assets/projects/damingniuji/p029.webp","assets/projects/damingniuji/p030.webp","assets/projects/damingniuji/p031.webp","assets/projects/damingniuji/p032.webp","assets/projects/damingniuji/p033.webp","assets/projects/damingniuji/p034.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把「可验证的鲜」做成顾客能带走的凭证——比如一张写明当日到货时间的卡片，让信任从店内延伸到社交平台。"
+  },
+  {
+    id:"longguang", cover:"assets/projects/longguang/p002.webp", kind:"case", cat:"开业全案", tag:"开业全案", date:"2025.07",
+    title:"上海风情 Bistro · 新店开业提案", client:"某上海风情 Bistro",
+    summary:"一家主打上海风情的面馆要开新店：把「不止于一碗面」的定位，做成开业、平台运营、月度营销、达人投放的一整套方案。",
+    background:"新店在新嘉中心，品牌想跳出「面馆」的品类印象，做成有城市记忆的社交空间。",
+    approach:[
+      "定核心：品牌定位、品牌故事、品牌元素一起定",
+      "做开业：开业活动与平台运营（点评 / 小红书 / 抖音）同步搭",
+      "排月度：月度营销提案 + 品牌达人投放",
+      "给进程：一张工作进程表，把开业前的时间节点写死"
+    ],
+    did:["品牌核心：品牌定位、品牌故事与门店体验落点。","开业活动 + 平台运营：账号基建与首波内容。","月度营销与达人投放：按节点排内容与达人。"],
+    outline:[["品牌核心","品牌定位、品牌故事、品牌元素"],["开业活动","新店开业动作"],["平台运营","点评 / 小红书 / 抖音"],["月度营销","月度营销提案"],["工作进程表","开业前节点排期"]],
+    images:["assets/projects/longguang/p001.webp","assets/projects/longguang/p002.webp","assets/projects/longguang/p003.webp","assets/projects/longguang/p004.webp","assets/projects/longguang/p005.webp","assets/projects/longguang/p006.webp","assets/projects/longguang/p007.webp","assets/projects/longguang/p008.webp","assets/projects/longguang/p009.webp","assets/projects/longguang/p010.webp","assets/projects/longguang/p011.webp","assets/projects/longguang/p012.webp","assets/projects/longguang/p013.webp","assets/projects/longguang/p014.webp","assets/projects/longguang/p015.webp","assets/projects/longguang/p016.webp","assets/projects/longguang/p017.webp","assets/projects/longguang/p018.webp","assets/projects/longguang/p019.webp","assets/projects/longguang/p020.webp","assets/projects/longguang/p021.webp","assets/projects/longguang/p022.webp","assets/projects/longguang/p023.webp","assets/projects/longguang/p024.webp","assets/projects/longguang/p025.webp","assets/projects/longguang/p026.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把「工作进程表」再往前推两周——开业前最容易掉的链子，是设计和物料的对齐。"
+  },
+  {
+    id:"lingxiaoxian", cover:"assets/projects/lingxiaoxian/p002.webp", kind:"case", cat:"开业全案", tag:"开业全案", date:"2026.05",
+    title:"新派融合 Bistro · 品牌新店活动提案", client:"某新派融合 Bistro",
+    summary:"以浙江「一城一鲜」为灵感的新派融合 Bistro，从品牌核心到开业活动、平台搭建、月度营销与达人投放。",
+    background:"新店要做「新派融合 Bistro」，口味上以浙江各地风味为线索；需要在开业前后把品牌语言和平台动作同时立起来。",
+    approach:[
+      "定核心：新派融合 Bistro——以浙江「一城一鲜」为灵感",
+      "做活动：开业活动策划，开业当天不做单一折扣",
+      "搭平台：点评、小红书、抖音的账号基建与首波内容",
+      "排月度：月度营销提案 + 品牌达人投放，附工作进程表"
+    ],
+    did:["品牌核心：品牌定位、品牌调性与策略关键词。","开业活动策划与平台搭建（点评运营）。","月度营销与达人投放排期。"],
+    outline:[["品牌核心","品牌定位、调性与策略关键词"],["开业活动策划","开业动作与机制"],["平台搭建与点评运营","账号基建与点评运营"],["月度营销提案","月度营销"],["品牌达人投放","达人内容投放"],["工作进程表","节点排期"]],
+    images:["assets/projects/lingxiaoxian/p001.webp","assets/projects/lingxiaoxian/p002.webp","assets/projects/lingxiaoxian/p003.webp","assets/projects/lingxiaoxian/p004.webp","assets/projects/lingxiaoxian/p005.webp","assets/projects/lingxiaoxian/p006.webp","assets/projects/lingxiaoxian/p007.webp","assets/projects/lingxiaoxian/p008.webp","assets/projects/lingxiaoxian/p009.webp","assets/projects/lingxiaoxian/p010.webp","assets/projects/lingxiaoxian/p011.webp","assets/projects/lingxiaoxian/p012.webp","assets/projects/lingxiaoxian/p013.webp","assets/projects/lingxiaoxian/p014.webp","assets/projects/lingxiaoxian/p015.webp","assets/projects/lingxiaoxian/p016.webp","assets/projects/lingxiaoxian/p017.webp","assets/projects/lingxiaoxian/p018.webp","assets/projects/lingxiaoxian/p019.webp","assets/projects/lingxiaoxian/p020.webp","assets/projects/lingxiaoxian/p021.webp","assets/projects/lingxiaoxian/p022.webp","assets/projects/lingxiaoxian/p023.webp","assets/projects/lingxiaoxian/p024.webp","assets/projects/lingxiaoxian/p025.webp","assets/projects/lingxiaoxian/p026.webp","assets/projects/lingxiaoxian/p027.webp","assets/projects/lingxiaoxian/p028.webp","assets/projects/lingxiaoxian/p029.webp","assets/projects/lingxiaoxian/p030.webp","assets/projects/lingxiaoxian/p031.webp","assets/projects/lingxiaoxian/p032.webp","assets/projects/lingxiaoxian/p033.webp","assets/projects/lingxiaoxian/p034.webp","assets/projects/lingxiaoxian/p035.webp","assets/projects/lingxiaoxian/p036.webp","assets/projects/lingxiaoxian/p037.webp","assets/projects/lingxiaoxian/p038.webp","assets/projects/lingxiaoxian/p039.webp","assets/projects/lingxiaoxian/p040.webp","assets/projects/lingxiaoxian/p041.webp","assets/projects/lingxiaoxian/p042.webp","assets/projects/lingxiaoxian/p043.webp","assets/projects/lingxiaoxian/p044.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把平台搭建放在品牌物料之前——账号先跑起来，开业时才有内容可发。"
+  },
+
+  /* ================= 分类二：月度复盘 ================= */
+  {
+    id:"fuluju", cover:"assets/projects/fuluju/p002.webp", kind:"case", cat:"月度复盘", tag:"月度复盘", date:"2026.05",
+    title:"粤式融合菜 · 月度复盘与 6 月活动提案", client:"某粤式融合菜品牌",
+    summary:"月度复盘不是汇报「做了什么」，而是用数据找出这家店还能拿到的分，再把它变成下个月的动作。",
+    background:"一家中高端粤式融合菜门店。4 月的星级、排名、评价都在动，单看总分会觉得「正常」，但要找到哪一项还能加分、怎么加，必须把经营评分和评价结构拆开看。",
+    approach:[
+      "看平台：ROS 经营评分逐项拆解，找「再努力就能拿到」的分",
+      "看门店：星级、好评结构与中差评归因",
+      "排动作：把可提分项按分值排序，最高一项 +18 分",
+      "做活动：6 月节气 / 节日日历 + 端午到场活动"
+    ],
+    did:["4 月复盘：星级评分对比、近期评价健康诊断、中评与差评逐条归因。","ROS 经营评分拆解：可提分项按「达成后加分」排序。","6 月活动提案：节气 / 节日宣发日历与端午活动方案。"],
+    outline:[["4 月复盘","星级评分数据对比 / 评价健康诊断 / 中评差评归因"],["ROS 经营评分","逐项拆解可提分动作"],["3-4 月数据环比","流量 / 交易 / 评价 / 团购"],["6 月活动提案","节气节日日历 + 端午节活动"]],
+    images:["assets/projects/fuluju/p001.webp","assets/projects/fuluju/p002.webp","assets/projects/fuluju/p003.webp","assets/projects/fuluju/p004.webp","assets/projects/fuluju/p005.webp","assets/projects/fuluju/p006.webp","assets/projects/fuluju/p007.webp","assets/projects/fuluju/p008.webp","assets/projects/fuluju/p009.webp","assets/projects/fuluju/p010.webp","assets/projects/fuluju/p011.webp","assets/projects/fuluju/p012.webp","assets/projects/fuluju/p013.webp","assets/projects/fuluju/p014.webp","assets/projects/fuluju/p015.webp","assets/projects/fuluju/p016.webp","assets/projects/fuluju/p017.webp","assets/projects/fuluju/p018.webp","assets/projects/fuluju/p019.webp","assets/projects/fuluju/p020.webp","assets/projects/fuluju/p021.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把复盘从「月度」改成「双周」。评价的窗口只有几天，等到月底再归因，动作已经晚了一步。"
+  },
+  {
+    id:"tianfu", cover:"assets/projects/tianfu/p002.webp", kind:"case", cat:"月度复盘", tag:"月度复盘", date:"2026.03",
+    title:"川味鱼头 · 3 月月度复盘", client:"某川味鱼头品牌",
+    summary:"3 月的星级、排名与评价结构都在动：把整体满意度拆成中评与差评逐条看，才知道问题到底出在哪。",
+    background:"上海火锅星级排名从前 14% 掉到前 17%，但整体好评率仍在上升——需要判断这是行业波动还是自身问题。",
+    approach:[
+      "比数据：3 月 vs 2 月的星级、排名与评价数",
+      "做诊断：评价健康度，标出异常评价风险",
+      "拆评价：中评 4 条、差评 1 条逐条归因",
+      "给动作：用餐期间回访、内部培训、每周 KPI 调整"
+    ],
+    did:["星级评分对比与近期评价健康诊断。","中评与差评逐条归因，并给出评价总结。","对接门店的执行动作清单。"],
+    outline:[["星级评分数据对比","2 月 vs 3 月"],["近期评价健康诊断","评价健康度与风险提示"],["中评与差评","逐条归因"],["近期评价总结","评价汇总与门店动作"]],
+    images:["assets/projects/tianfu/p001.webp","assets/projects/tianfu/p002.webp","assets/projects/tianfu/p003.webp","assets/projects/tianfu/p004.webp","assets/projects/tianfu/p005.webp","assets/projects/tianfu/p006.webp","assets/projects/tianfu/p007.webp","assets/projects/tianfu/p008.webp","assets/projects/tianfu/p009.webp","assets/projects/tianfu/p010.webp","assets/projects/tianfu/p011.webp","assets/projects/tianfu/p012.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把「差评归因」和「门店动作」做成一张表——复盘最怕看完就结束。"
+  },
+  {
+    id:"yongyue", cover:"assets/projects/yongyue/p002.webp", kind:"case", cat:"月度复盘", tag:"月度复盘", date:"2026.11",
+    title:"宁波渔家菜 · 10 月月度复盘", client:"某宁波渔家菜品牌",
+    summary:"10 月的复盘：星级与排名、近期评价健康度，配合中评逐条归因，给出下个月的服务动作。",
+    background:"张江纳仕国际社区店，10 月的星级与评价结构有波动，需要找到可执行的服务改进项。",
+    approach:[
+      "比数据：10 月 vs 9 月的星级与排名",
+      "做诊断：近期评价健康度与异常评价提示",
+      "拆评价：1001–1031 的中评逐条归因",
+      "给动作：服务动线、出餐与门店沟通的改进项"
+    ],
+    did:["星级评分数据对比与近期评价诊断。","中评逐条归因与评价总结。","下月的门店动作建议。"],
+    outline:[["星级评分数据对比","9 月 vs 10 月"],["近期评价健康诊断","评价健康度与风险提示"],["中评","逐条归因"],["近期评价总结","评价汇总与门店动作"]],
+    images:["assets/projects/yongyue/p001.webp","assets/projects/yongyue/p002.webp","assets/projects/yongyue/p003.webp","assets/projects/yongyue/p004.webp","assets/projects/yongyue/p005.webp","assets/projects/yongyue/p006.webp","assets/projects/yongyue/p007.webp","assets/projects/yongyue/p008.webp","assets/projects/yongyue/p009.webp","assets/projects/yongyue/p010.webp","assets/projects/yongyue/p011.webp","assets/projects/yongyue/p012.webp","assets/projects/yongyue/p013.webp","assets/projects/yongyue/p014.webp","assets/projects/yongyue/p015.webp","assets/projects/yongyue/p016.webp","assets/projects/yongyue/p017.webp","assets/projects/yongyue/p018.webp","assets/projects/yongyue/p019.webp","assets/projects/yongyue/p020.webp","assets/projects/yongyue/p021.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把复盘的结论压成三句话——门店只看三句，才会真的改。"
+  },
+  {
+    id:"yanchunzang", cover:"assets/projects/yanchunzang/p002.webp", kind:"case", cat:"月度复盘", tag:"月度复盘", date:"2026.11",
+    title:"江南私宴 · 10 月月度复盘", client:"某江南私宴品牌",
+    summary:"金豫路店的 10 月复盘：先把星级和评价的「正常波动」和「真问题」分开，再谈下个月的动作。",
+    background:"江南私宴的金豫路店，10 月的评价结构变化不大，但中评里的具体问题需要逐条确认。",
+    approach:[
+      "比数据：10 月 vs 9 月的星级与排名",
+      "做诊断：评价健康度与异常评价提示",
+      "拆评价：中评逐条归因",
+      "给动作：把评价里的问题转成门店可执行的动作"
+    ],
+    did:["星级评分数据对比与评价健康诊断。","中评逐条归因与评价总结。","下月门店动作建议。"],
+    outline:[["星级评分数据对比","9 月 vs 10 月"],["近期评价健康诊断","评价健康度与风险提示"],["中评","逐条归因"],["近期评价总结","评价汇总与门店动作"]],
+    images:["assets/projects/yanchunzang/p001.webp","assets/projects/yanchunzang/p002.webp","assets/projects/yanchunzang/p003.webp","assets/projects/yanchunzang/p004.webp","assets/projects/yanchunzang/p005.webp","assets/projects/yanchunzang/p006.webp","assets/projects/yanchunzang/p007.webp","assets/projects/yanchunzang/p008.webp","assets/projects/yanchunzang/p009.webp","assets/projects/yanchunzang/p010.webp","assets/projects/yanchunzang/p011.webp","assets/projects/yanchunzang/p012.webp","assets/projects/yanchunzang/p013.webp","assets/projects/yanchunzang/p014.webp","assets/projects/yanchunzang/p015.webp","assets/projects/yanchunzang/p016.webp","assets/projects/yanchunzang/p017.webp","assets/projects/yanchunzang/p018.webp","assets/projects/yanchunzang/p019.webp","assets/projects/yanchunzang/p020.webp"],
+    captions:[],
+    retro:"如果重做一次，我会更早把「好评结构」拉出来看——只看星级，会漏掉评价里真正的信息。"
+  },
+
+  /* ================= 分类三：品牌策略 ================= */
+  {
+    id:"wuweitai", cover:"assets/projects/wuweitai/p002.webp", kind:"case", cat:"品牌策略", tag:"营销诊断", date:"2026.11",
+    title:"泰式咖喱 · 品牌营销诊断", client:"某泰式咖喱品牌",
+    summary:"用 11 个月的美团、点评后台数据做漏斗诊断，找到「进店点击在涨、进店后承接在掉」这个真正的缺口。",
+    background:"一家泰式咖喱门店，2026 年的成交有波动。开业不短了，问题不再是「有没有曝光」，而是从看到店、从进店到成交的哪一段在漏。",
+    approach:[
+      "建基线：抓 2026.01–11 的美团 / 点评后台数据",
+      "拆漏斗：曝光→访问→购买→核销，逐层看转化率",
+      "找缺口：进店点击 9.06%→13.04% 在涨，进店后购买承接走弱",
+      "给建议：营销平台现状与改进建议"
+    ],
+    did:["抓取 2026.01–2026.11 的后台数据，建立门店基线。","拆流量漏斗与转化对比，定位到「进店后承接」这一层。","拆交易与售卖量趋势，给出营销平台改进建议。"],
+    outline:[["门店基础信息","类目、榜单与均价"],["核心指标总览","成交、人数、评价、ROS"],["流量漏斗与转化","曝光→访问→购买→核销"],["交易与售卖量趋势","9 / 10 / 11 月对比"],["评价、星级与 ROS 诊断","逐项看"],["营销平台现状与改进建议","落地动作"]],
+    images:["assets/projects/wuweitai/p001.webp","assets/projects/wuweitai/p002.webp","assets/projects/wuweitai/p003.webp","assets/projects/wuweitai/p004.webp","assets/projects/wuweitai/p005.webp","assets/projects/wuweitai/p006.webp","assets/projects/wuweitai/p007.webp","assets/projects/wuweitai/p008.webp","assets/projects/wuweitai/p009.webp","assets/projects/wuweitai/p010.webp","assets/projects/wuweitai/p011.webp","assets/projects/wuweitai/p012.webp","assets/projects/wuweitai/p013.webp","assets/projects/wuweitai/p014.webp","assets/projects/wuweitai/p015.webp","assets/projects/wuweitai/p016.webp","assets/projects/wuweitai/p017.webp","assets/projects/wuweitai/p018.webp","assets/projects/wuweitai/p019.webp","assets/projects/wuweitai/p020.webp","assets/projects/wuweitai/p021.webp","assets/projects/wuweitai/p022.webp"],
+    captions:[],
+    retro:"如果重做一次，我会在抓数之前先和门店对齐口径——11 月只有半个月数据，放进环比里会让趋势失真。"
+  },
+  {
+    id:"jingzuan", cover:"assets/projects/jingzuan/p002.webp", kind:"case", cat:"品牌策略", tag:"品牌提案", date:"2026.05",
+    title:"一站式保洁 · 品牌核心策略提案", client:"某家政保洁品牌",
+    summary:"上海本土家庭 + 企业的一站式保洁品牌：从「派单平台」转向「自营服务」，把标准讲成顾客听得懂的话。",
+    background:"品牌想讲清楚自己和普通保洁的区别：不是再做一个派单平台，而是自营、持证、一单一消毒。",
+    approach:[
+      "找差异：不做派单平台，自营 + 国企标准",
+      "定卖点：德国卡赫蒸汽消毒、一户一布一单一消毒、社区共享降本 30–40%",
+      "切客群：家庭 + 企业两条线",
+      "给策略：品牌定位、Slogan、品牌调性"
+    ],
+    did:["品牌定位与 Slogan。","核心卖点与目标客群梳理。","品牌故事与品牌策略关键词。"],
+    outline:[["品牌核心策略","定位、Slogan、卖点、客群"],["各平台运营策略与竞品参考","平台与竞品"],["活动策划","活动与机制"],["月度营销提案","月度营销"]],
+    images:["assets/projects/jingzuan/p001.webp","assets/projects/jingzuan/p002.webp","assets/projects/jingzuan/p003.webp","assets/projects/jingzuan/p004.webp","assets/projects/jingzuan/p005.webp","assets/projects/jingzuan/p006.webp","assets/projects/jingzuan/p007.webp","assets/projects/jingzuan/p008.webp","assets/projects/jingzuan/p009.webp","assets/projects/jingzuan/p010.webp","assets/projects/jingzuan/p011.webp","assets/projects/jingzuan/p012.webp","assets/projects/jingzuan/p013.webp","assets/projects/jingzuan/p014.webp","assets/projects/jingzuan/p015.webp","assets/projects/jingzuan/p016.webp","assets/projects/jingzuan/p017.webp","assets/projects/jingzuan/p018.webp","assets/projects/jingzuan/p019.webp","assets/projects/jingzuan/p020.webp","assets/projects/jingzuan/p021.webp","assets/projects/jingzuan/p022.webp","assets/projects/jingzuan/p023.webp","assets/projects/jingzuan/p024.webp","assets/projects/jingzuan/p025.webp","assets/projects/jingzuan/p026.webp","assets/projects/jingzuan/p027.webp","assets/projects/jingzuan/p028.webp","assets/projects/jingzuan/p029.webp","assets/projects/jingzuan/p030.webp","assets/projects/jingzuan/p031.webp","assets/projects/jingzuan/p032.webp","assets/projects/jingzuan/p033.webp","assets/projects/jingzuan/p034.webp","assets/projects/jingzuan/p035.webp","assets/projects/jingzuan/p036.webp","assets/projects/jingzuan/p037.webp","assets/projects/jingzuan/p038.webp","assets/projects/jingzuan/p039.webp","assets/projects/jingzuan/p040.webp","assets/projects/jingzuan/p041.webp","assets/projects/jingzuan/p042.webp","assets/projects/jingzuan/p043.webp","assets/projects/jingzuan/p044.webp","assets/projects/jingzuan/p045.webp","assets/projects/jingzuan/p046.webp","assets/projects/jingzuan/p047.webp","assets/projects/jingzuan/p048.webp","assets/projects/jingzuan/p049.webp","assets/projects/jingzuan/p050.webp","assets/projects/jingzuan/p051.webp","assets/projects/jingzuan/p052.webp","assets/projects/jingzuan/p053.webp","assets/projects/jingzuan/p054.webp","assets/projects/jingzuan/p055.webp","assets/projects/jingzuan/p056.webp","assets/projects/jingzuan/p057.webp","assets/projects/jingzuan/p058.webp","assets/projects/jingzuan/p059.webp","assets/projects/jingzuan/p060.webp","assets/projects/jingzuan/p061.webp","assets/projects/jingzuan/p062.webp","assets/projects/jingzuan/p063.webp","assets/projects/jingzuan/p064.webp","assets/projects/jingzuan/p065.webp","assets/projects/jingzuan/p066.webp","assets/projects/jingzuan/p067.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把「一户一布」做成可视化标准——标准只有被看见，才是卖点。"
+  },
+  {
+    id:"hiyaki", cover:"assets/projects/hiyaki/p002.webp", kind:"case", cat:"品牌策略", tag:"品牌调性", date:"2026",
+    role:"品牌策略 / 品牌调性（视觉由设计师完成）",
+    division:"分工：本案例中，品牌策略与品牌调性由我负责；品牌视觉（角色设定、风格延展、灯箱与周边应用）由公司设计师完成，我负责给方向、验收并向客户提报。",
+    title:"小牛 IP · 品牌调性与视觉方向提案", client:"某日式烧鸟品牌",
+    summary:"品牌要做一个小牛 IP：先由我定品牌策略与品牌调性，公司设计师据此出三种视觉风格（极简矢量 / 肌理 / 灯箱），我负责方向把关与向客户提报。",
+    background:"品牌要做一个小牛 IP，但「可爱」不是唯一答案——要什么气质、给谁看、用在哪，得先在策略和调性里说清楚，视觉才有依据。",
+    approach:[
+      "定调性：IP 的品牌策略与气质——给谁看、用在哪",
+      "给方向：和公司设计师对齐三种视觉方向（极简矢量 / 肌理 / 灯箱）",
+      "看落地：设计师出稿后做评估，整理成提案向客户提报"
+    ],
+    did:["定品牌策略与品牌调性，明确 IP 的气质与使用场景。","和公司设计师对齐三种视觉方向，并在出稿后做评估。","把设计师的成稿整理成提案，向客户提报。"],
+    outline:[["品牌策略与调性","IP 气质、目标人群、使用场景"],["极简矢量风","设计师方案 · 角色设定与延展"],["肌理风","设计师方案 · 材质与质感"],["灯箱风","设计师方案 · 灯箱与店内应用"]],
+    images:["assets/projects/hiyaki/p001.webp","assets/projects/hiyaki/p002.webp","assets/projects/hiyaki/p003.webp","assets/projects/hiyaki/p004.webp","assets/projects/hiyaki/p005.webp","assets/projects/hiyaki/p006.webp","assets/projects/hiyaki/p007.webp","assets/projects/hiyaki/p008.webp","assets/projects/hiyaki/p009.webp"],
+    captions:[],
+    retro:"如果重做一次，我会先定「用在哪」再定「长什么样」——灯箱和周边对 IP 的要求完全不同。"
+  },
+  {
+    id:"huokao", cover:"assets/projects/huokao/p002.webp", kind:"case", cat:"品牌策略", tag:"品牌策略", date:"2026.06",
+    role:"品牌策略 / 品牌调性（视觉由设计师完成）",
+    division:"分工：本案例中，品牌策略与品牌调性由我负责；品牌视觉（标志、纹样、色彩）由公司设计师完成，我负责给方向、验收并向客户提报。",
+    title:"浙西风味菜 · 品牌策略与 VI 提案", client:"某浙西风味菜品牌",
+    summary:"品牌要升级 VI：我先定品牌策略与品牌调性，把「浙西」讲清楚；公司设计师据此做视觉，我负责方向与提报。",
+    background:"品牌要升级 VI，但视觉之前需要先把品牌策略和调性定下来——视觉解决「长什么样」，策略和调性决定「为什么长这样」。",
+    approach:[
+      "看基础：品牌基础信息与品牌信任状",
+      "定策略：品牌策略与品牌调性，先把「浙西」讲清楚",
+      "交设计：视觉（标志、纹样、色彩）由公司设计师完成",
+      "做提报：设计师出稿后，我负责整合与向客户提报"
+    ],
+    did:["品牌基础信息与信任状梳理。","品牌策略与品牌调性。","和公司设计师对齐方向，出稿后做评估并向客户提报。"],
+    outline:[["壹 品牌策略","基础信息与信任状"],["贰 品牌调性","调性与关键词"],["叁 品牌视觉","公司设计师完成 · 标志、纹样、色彩"]],
+    images:["assets/projects/huokao/p001.webp","assets/projects/huokao/p002.webp","assets/projects/huokao/p003.webp","assets/projects/huokao/p004.webp","assets/projects/huokao/p005.webp","assets/projects/huokao/p006.webp","assets/projects/huokao/p007.webp","assets/projects/huokao/p008.webp","assets/projects/huokao/p009.webp","assets/projects/huokao/p010.webp","assets/projects/huokao/p011.webp","assets/projects/huokao/p012.webp","assets/projects/huokao/p013.webp","assets/projects/huokao/p014.webp","assets/projects/huokao/p015.webp","assets/projects/huokao/p016.webp","assets/projects/huokao/p017.webp","assets/projects/huokao/p018.webp","assets/projects/huokao/p019.webp","assets/projects/huokao/p020.webp","assets/projects/huokao/p021.webp","assets/projects/huokao/p022.webp","assets/projects/huokao/p023.webp","assets/projects/huokao/p024.webp","assets/projects/huokao/p025.webp","assets/projects/huokao/p026.webp","assets/projects/huokao/p027.webp","assets/projects/huokao/p028.webp","assets/projects/huokao/p029.webp","assets/projects/huokao/p030.webp","assets/projects/huokao/p031.webp","assets/projects/huokao/p032.webp","assets/projects/huokao/p033.webp","assets/projects/huokao/p034.webp","assets/projects/huokao/p035.webp","assets/projects/huokao/p036.webp"],
+    captions:[],
+    retro:"如果重做一次，我会把「调性」做成可执行的词表——设计师能直接用的那种。"
+  },
+
+  /* ================= 其他项目 ================= */
+  {
+    id:"taojing-matrix", tag:"新媒体运营", date:"2025.05 – 2025.10",
+    title:"小红书矩阵与公众号运营",
+    meta:[["公司","景德镇陶鲸文化传播"],["时间","2025.05 – 2025.10"],["角色","新媒体主管（带 5 人）"],["范围","小红书矩阵 · 公众号「陶鲸文化美育研学」"]],
+    summary:"带 5 人从零搭小红书矩阵、重做公众号发布规划：账号总粉丝量增长 150%，3 个月获客 280+ 人。",
+    images:["assets/projects/taojing-matrix/cover.webp","assets/projects/taojing-matrix/01.webp","assets/projects/taojing-matrix/02.webp","assets/projects/taojing-matrix/03.webp"],
+    captions:["小红书账号矩阵","小红书内容与选题","公众号内容：陶鲸文化美育研学"],
+    background:"团队刚组建，账号没有稳定的选题与发布节奏——想到什么发什么，数据自然起不来。",
+    approach:["先把内容变成可复制的排期：选题库、内容模板、发布节奏。","用标题与封面的 A/B 测试找规律，按数据回淘汰选题方向。","按种草 / 测评 / 团购分层，把内容接到私域与到店。"],
+    did:["带 5 人搭建小红书矩阵，定选题库与内容模板。","改公众号的内容与发布规划，做标题、封面、排版的 A/B 测试。","按内容分层接私域与到店。"],
+    results:[["150","%","账号粉丝增长"],["5.2","%","平均互动率"],["21","%","单篇最高打开率"],["280","+","人 3 个月获客"],["34","%","到店成交转化"],["5","人","团队规模"]],
+    retro:"再来一次，我会更早把「爆款」和「转化款」分开管。互动率高的内容往往不带来客户，能带来客户的内容数据反而平淡。"
+  },
+  {
+    id:"qiaojian-nanning", tag:"影视综艺", date:"2025.08",
+    title:"纪录片《桥见南宁》",
+    meta:[["项目","独立创作 · NCDA 参赛作品"],["时间","2025.08"],["角色","导演 / 文案（第一作者）"],["范围","城市纪录片"]],
+    summary:"以南宁的桥为切口做一座城市的纪录片，负责叙事结构、解说文案与成片，获 NCDA 广西赛区二等奖。",
+    video:"assets/media/qiaojian-15s.mp4",
+    videoPoster:"assets/media/qiaojian-poster.jpg",
+    videoCaption:"《桥见南宁》15 秒节选",
+    images:[],
+    background:"桥是南宁城市形态里最强的符号之一：它决定了人怎么过江、商圈怎么长、一座城怎么被切开又连起来。",
+    approach:["不做风光片，用桥来讲城市的生长——以几座不同年代的桥为线索，串起城市空间与人的移动。"],
+    did:["定叙事结构与分镜。","写解说文案并打磨配音节奏。","组织拍摄与剪辑，控制成片节奏与调色方向。"],
+    results:[["二等奖","","NCDA 广西赛区"],["第 13 届","","全国高校数字艺术设计大赛"],["第一作者","","共 5 人署名"]],
+    retro:"成片最大的遗憾是采访量不够：解说词撑住了结构，但缺普通人的声音，城市就还是「被讲述」而不是「自己在说」。"
+  },
+  {
+    id:"kaishi-tiaowuba", tag:"影视综艺", date:"2024.06 – 2024.09",
+    title:"综艺《开始跳舞吧》第二季",
+    meta:[["公司","南京心有林夕文化传媒"],["时间","2024.06 – 2024.09"],["角色","执行制片（实习）"],["范围","综艺录制 · 晚会《后浪之夜》"]],
+    summary:"综艺与晚会两档录制现场的现场执行：舞台、灯光、音响的联调由我把控，突发问题当场处置。",
+    images:["assets/projects/kaishi-tiaowuba/cover.webp","assets/projects/kaishi-tiaowuba/01.webp","assets/projects/kaishi-tiaowuba/02.webp"],
+    captions:["节目录制现场：十个少年团","录制台本框架","节目评审标准"],
+    background:"综艺录制是多部门并行的流水线，任何一环卡住，整条流程就停——现场执行的价值在于让流程不停。",
+    approach:["现场出问题几乎都是因为某个环节的通知晚了半小时，所以先做「提前量」：把每个环节的最晚确认时间写死。"],
+    did:["舞台布置、灯光与音响的现场联调，按流程调整走位与机位。","推进节目定位、赛制安排与选手招募筛选，拉平导演、摄像、灯光、舞美各组。","协同筹备晚会所需资源：场地、设备与嘉宾对接。"],
+    results:[["2","档","综艺 + 晚会现场执行"],["1.5","个月","从筹备到录制"]],
+    retro:"这段最大的收获是「提前量」：后来我做全案排期，会先把每个环节的最晚确认时间写死。"
+  },
+  {
+    id:"xueqinghui", tag:"内容与传播", date:"2023.09 – 2023.12",
+    title:"首届学青会现场报道",
+    meta:[["机构","新华社广西分社"],["时间","2023.09 – 2023.12"],["角色","实习记者"],["范围","田径 · 击剑赛区"]],
+    summary:"首届学青会田径、击剑赛区的现场报道，主要负责拍摄；独立完成 42 人次采访、15 篇赛事稿件。",
+    images:["assets/projects/xueqinghui/cover.webp","assets/projects/xueqinghui/01.webp","assets/projects/xueqinghui/02.webp","assets/projects/xueqinghui/03.webp"],
+    captions:["学青会击剑 · 女子重剑金牌赛","颁奖时刻","新华网报道：击剑综合","新华网报道：男子重剑个人铜牌赛况"],
+    background:"综合性运动会的赛区报道，赛程密集、截稿以小时计，采访资源必须自己抢。",
+    approach:["现场采访没有第二次机会：问到什么，就得当场想清楚怎么写。"],
+    did:["负责田径、击剑赛区的现场拍摄与采访，完成 42 人次采访、15 篇赛事稿件。","作为 6 人小组成员，3 日内完成开幕式专题策划，产出 H5 与短视频合集。","独立采写新闻稿 37 篇，单篇最高阅读量超 25 万。"],
+    results:[["37","篇","独立采写新闻稿"],["10","篇","被采用"],["25","万+","单篇最高阅读"],["42","人次","赛事采访"],["15","篇","赛事稿件"]],
+    retro:"媒体训练给我最硬的东西是「快而不糙」：这一点后来做提案时同样成立——客户给的时间窗口通常只有一次。"
+  }
+];
+
+const CAPS = [
+  { n:"01", t:"策略与策划", p:"先做市场调研、竞品拆解与用户画像，定下品牌定位与活动主题，再展开 Big Idea、内容框架与传播路径。把「先策略、后创意」固定成团队顺序，方向性返工明显减少。", tags:["品牌定位","全案策划","竞品分析","活动策划"] },
+  { n:"02", t:"内容与运营", p:"搭过小红书矩阵，也改过公众号的发布规划：定选题库与内容模板、排发布节奏，用标题和封面的 A/B 测试找规律，再把内容接到获客上。粉丝增长 150%、单篇最高打开率 21%。", tags:["小红书矩阵","公众号","选题库","达人对接"] },
+  { n:"03", t:"制作与执行", p:"现场执行、拍摄与剪辑都能自己上手；舞台、灯光、音响的现场联调由我把控。用大模型写初稿、梳理竞品与舆情，AI 生图出视觉草稿，把选题到可提案初稿的周期压短。", tags:["Photoshop","Premiere","Illustrator","H5 · 短视频"] }
+];
+
+const TIMELINE = [
+  { d:"2026.02 – 2026.11", o:"上海麟一文化传媒", r:"全案策划", n:"主导 20 个中高端餐饮及连锁品牌全案，覆盖 50+ 家门店；对接达人 500+ 人次，按期交付率 98%。" },
+  { d:"2025.05 – 2025.10", o:"景德镇陶鲸文化传播", r:"新媒体主管", n:"带 5 人团队负责小红书矩阵与公众号，账号粉丝增长 150%，3 个月渠道获客 280+ 人。" },
+  { d:"2024.12 – 2025.04", o:"广西乐养物业服务", r:"品牌策划（实习）", n:"策划落地社区文化活动，覆盖 3 个社区、5000+ 人次参与。" },
+  { d:"2024.06 – 2024.09", o:"南京心有林夕文化传媒", r:"执行制片（实习）", n:"综艺《开始跳舞吧》第二季与晚会《后浪之夜》的现场执行。" },
+  { d:"2023.09 – 2023.12", o:"新华社广西分社", r:"实习记者", n:"独立采写 37 篇稿件；负责首届学青会田径、击剑赛区的现场拍摄与报道。" }
+];
+
+const AWARDS = [
+  { d: "2026.04", o: "第三届全国大学生职业规划大赛（广西赛区）", r: "银奖", n: "就业赛道 · 高教本科生组，广西壮族自治区教育厅主办。" },
+  { d: "2025.08", o: "第 13 届未来设计师 · 全国高校数字艺术设计大赛", r: "广西赛区二等奖", n: "纪录片《桥见南宁》，动画与视频设计，第一作者。" },
+  { d: "2023.11", o: "第九届中国国际「互联网+」大学生创新创业大赛", r: "广西赛区铜奖", n: "项目《非遗传承+现代化商业体系》，项目负责人。" },
+  { d: "2024.09", o: "中国国际大学生创新大赛（2024）", r: "广西赛区铜奖", n: "项目《稻润硅源》，项目负责人。" }
+];
+
+/* ============================================================ */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* ---------- 渲染作品：分类策划案卡片 + 其他项目索引 ---------- */
+const caseList = PROJECTS.filter(p => p.kind === "case");
+const restList = PROJECTS.filter(p => p.kind !== "case");
+const cats = ["全部", ...Array.from(new Set(caseList.map(p => p.cat)))];
+
+$("#catTabs").innerHTML = cats.map((c, i) =>
+  `<button class="tab${i === 0 ? " on" : ""}" type="button" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+
+$("#cases").innerHTML = caseList.map(p => `
+  <article class="card rv" role="button" tabindex="0" data-id="${p.id}" data-cat="${esc(p.cat)}"
+           aria-label="查看案例：${esc(p.title)}">
+    <div class="card__media">
+      <img src="${p.cover || p.images[0]}" alt="${esc(p.title)}" loading="lazy">
+    </div>
+    <div class="card__body">
+      <div class="card__top">
+        <span class="card__tag">${esc(p.tag)}</span>
+        <span class="card__date num">${esc(p.date)}</span>
+      </div>
+      <h3 class="card__title">${esc(p.title)}</h3>
+      <p class="card__client">${esc(p.client)}</p>
+      <p class="card__desc">${esc(p.summary)}</p>
+      <span class="card__more">查看案例 <i></i></span>
+    </div>
+  </article>`).join("");
+
+$("#catTabs").addEventListener("click", e => {
+  const b = e.target.closest(".tab");
+  if (!b) return;
+  $$("#catTabs .tab").forEach(t => t.classList.toggle("on", t === b));
+  const cat = b.dataset.cat;
+  $$("#cases .card").forEach(c => {
+    c.style.display = (cat === "全部" || c.dataset.cat === cat) ? "" : "none";
+  });
+});
+
+$("#morelist").innerHTML = restList.map(p => `
+  <li>
+    <button class="idx__row" type="button" data-id="${p.id}">
+      <span class="idx__dot" aria-hidden="true"></span>
+      <span class="idx__title">${esc(p.title)}</span>
+      <span class="idx__tag">${esc(p.tag)}</span>
+      <span class="idx__date num">${esc(p.date)}</span>
+      <span class="idx__arrow" aria-hidden="true">↗</span>
+    </button>
+  </li>`).join("");
+
+/* ---------- 渲染能力 / 履历 / 获奖 ---------- */
+$("#capsGrid").innerHTML = CAPS.map(c => `
+  <div class="cap">
+    <p class="cap__n num">${c.n}</p>
+    <h3 class="cap__t">${esc(c.t)}</h3>
+    <p class="cap__p">${esc(c.p)}</p>
+    <div class="cap__tags">${c.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+  </div>`).join("");
+
+const row = it => `
+  <div class="tl__row">
+    <div class="tl__date num">${esc(it.d)}</div>
+    <div class="tl__main">
+      <span class="tl__org">${esc(it.o)}</span><span class="tl__role">${esc(it.r)}</span>
+      <span class="tl__note">${esc(it.n)}</span>
+    </div>
+  </div>`;
+
+$("#timeline").innerHTML = TIMELINE.map(row).join("");
+$("#awards").innerHTML = AWARDS.map(row).join("");
+
+/* ---------- 弹窗 ---------- */
+const modal = $("#modal"), panel = $("#panel"), track = $("#mTrack");
+const mDots = $("#mDots"), mCount = $("#mCount"), mPrev = $("#mPrev"), mNext = $("#mNext");
+let lastFocus = null, currentImages = [], currentCaptions = [], slideCount = 0;
+
+function openModal(id) {
+  const p = PROJECTS.find(x => x.id === id);
+  if (!p) return;
+  lastFocus = document.activeElement;
+
+  $("#mTag").textContent = p.tag;
+  $("#mTitle").textContent = p.title;
+  $("#mSummary").textContent = p.summary;
+
+  const metaList = p.meta || [["客户", p.client], ["时间", p.date], ["角色", p.role || "全案策划"], ["类型", p.tag]];
+  $("#mMeta").innerHTML = metaList
+    .map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+
+  /* 轮播 */
+  currentImages = p.images;
+  currentCaptions = p.captions || [];
+  const videoSlide = p.video
+    ? `<div class="slide"><video src="${p.video}" poster="${p.videoPoster || ""}" controls muted playsinline preload="metadata"></video></div>`
+    : "";
+  if (currentImages.length || p.video) {
+    track.innerHTML = videoSlide + currentImages.map((src, i) =>
+      `<div class="slide"><img src="${src}" alt="${esc(p.captions[i] || p.title)}" loading="lazy"></div>`
+    ).join("");
+    $("#mCarousel").style.display = "";
+    $("#mCarousel").classList.remove("car--single");
+    slideCount = currentImages.length + (p.video ? 1 : 0);
+    mDots.innerHTML = slideCount > 12 ? "" : Array.from({ length: slideCount }).map((_, i) =>
+      `<button data-i="${i}" aria-label="第 ${i + 1} 张" aria-current="${i === 0}"></button>`).join("");
+  } else {
+    track.innerHTML = `<div class="slide slide--empty">项目图片整理中</div>`;
+    $("#mCarousel").style.display = "";
+    $("#mCarousel").classList.add("car--single");
+    slideCount = 1;
+    mDots.innerHTML = "";
+  }
+  mPrev.disabled = true;
+  mNext.disabled = slideCount <= 1;
+  updateCount(0);
+
+  /* 正文 */
+  const results = (p.results || []).map(([n, u, l]) =>
+    `<div><b>${esc(n)}<small>${esc(u)}</small></b><span>${esc(l)}</span></div>`).join("");
+  const sec = [];
+  if (p.division) sec.push(`<p class="mnote division">${esc(p.division)}</p>`);
+  sec.push(`<section class="msec"><h3>背景</h3><p>${esc(p.background)}</p></section>`);
+  if (p.approach) {
+    const steps = Array.isArray(p.approach)
+      ? `<ol class="steps">${p.approach.map((t, i) =>
+          `<li><span class="steps__n">${String(i + 1).padStart(2, "0")}</span><span class="steps__t">${esc(t)}</span></li>`).join("")}</ol>`
+      : `<p>${esc(p.approach)}</p>`;
+    sec.push(`<section class="msec"><h3>思路</h3>${steps}</section>`);
+  }
+  sec.push(`<section class="msec"><h3>我做了什么</h3><ul class="mlist">${p.did.map(d => `<li>${esc(d)}</li>`).join("")}</ul></section>`);
+  if (p.results) {
+    sec.push(`<section class="msec"><h3>结果</h3><div class="mstats">${results}</div>` +
+             (p.resultsNote ? `<p class="mnote">${esc(p.resultsNote)}</p>` : "") + `</section>`);
+  }
+  if (p.outline) {
+    sec.push(`<section class="msec"><h3>提案结构</h3><ul class="outline">${p.outline.map(([t, d]) =>
+      `<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join("")}</ul></section>`);
+  }
+  sec.push(`<section class="msec"><h3>如果重做一次</h3><p>${esc(p.retro)}</p></section>`);
+  $("#mBody").innerHTML = sec.join("");
+
+  modal.dataset.open = "true";
+  document.body.classList.add("is-locked");
+  track.scrollLeft = 0;
+  $("#mClose").focus({ preventScroll: true });
+  panel.scrollTop = 0;
+}
+
+function closeModal() {
+  modal.dataset.open = "false";
+  document.body.classList.remove("is-locked");
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+
+function updateCount(i) {
+  const cap = currentCaptions[i] || "";
+  mCount.textContent = slideCount > 1
+    ? `${String(i + 1).padStart(2, "0")} / ${String(slideCount).padStart(2, "0")}`
+    : "";
+  const capEl = $("#mCap");
+  if (capEl) capEl.textContent = cap;
+  mPrev.disabled = i <= 0;
+  mNext.disabled = i >= slideCount - 1;
+  $$("#mDots button").forEach((b, k) => b.setAttribute("aria-current", String(k === i)));
+}
+
+function goTo(i) {
+  i = Math.max(0, Math.min(i, slideCount - 1));
+  track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+}
+
+let scrollTick = null;
+track.addEventListener("scroll", () => {
+  if (scrollTick) return;
+  scrollTick = requestAnimationFrame(() => {
+    scrollTick = null;
+    const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+    updateCount(Math.min(i, slideCount - 1));
+  });
+}, { passive: true });
+
+mPrev.addEventListener("click", () => goTo(Math.round(track.scrollLeft / track.clientWidth) - 1));
+mNext.addEventListener("click", () => goTo(Math.round(track.scrollLeft / track.clientWidth) + 1));
+mDots.addEventListener("click", e => {
+  const b = e.target.closest("button[data-i]");
+  if (b) goTo(+b.dataset.i);
+});
+$("#mClose").addEventListener("click", closeModal);
+
+/* 作品事件：重点卡 + 索引行 */
+const WORK_TARGET = "#cases [data-id], #morelist [data-id]";
+document.addEventListener("click", e => {
+  const t = e.target.closest(WORK_TARGET);
+  if (t) openModal(t.dataset.id);
+});
+document.addEventListener("keydown", e => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  const t = e.target.closest(WORK_TARGET);
+  if (t) { e.preventDefault(); openModal(t.dataset.id); }
+});
+
+/* 关闭：点遮罩 / ESC */
+modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
+document.addEventListener("keydown", e => {
+  if (modal.dataset.open !== "true") return;
+  if (e.key === "Escape") closeModal();
+  if (e.key === "ArrowLeft") { e.preventDefault(); goTo(Math.round(track.scrollLeft / track.clientWidth) - 1); }
+  if (e.key === "ArrowRight") { e.preventDefault(); goTo(Math.round(track.scrollLeft / track.clientWidth) + 1); }
+});
+
+
+/* ---------- 联系页：复制 ---------- */
+document.addEventListener("click", e => {
+  const btn = e.target.closest(".crow__copy");
+  if (!btn) return;
+  const text = btn.dataset.copy || "";
+  const done = () => {
+    const old = btn.textContent;
+    btn.textContent = "已复制";
+    setTimeout(() => { btn.textContent = old; }, 1400);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  } else { fallback(); }
+  function fallback() {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+});
+/* ---------- 顶栏状态 + 滚动淡入 ---------- */
+const bar = $("#topbar");
+const onScroll = () => bar.classList.toggle("on", window.scrollY > 8);
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+
+const io = "IntersectionObserver" in window
+  ? new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    }), { rootMargin: "0px 0px -10% 0px", threshold: .05 })
+  : null;
+$$(".rv").forEach(el => io ? io.observe(el) : el.classList.add("in"));
+</script>
+</body>
+</html>
