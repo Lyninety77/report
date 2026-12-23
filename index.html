@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>李彭可悦 ｜ 品牌策划 · 新媒体 · 影视</title>
-<meta name="description" content="李彭可悦，2027 届网络与新媒体本科。20 个中高端餐饮及连锁品牌全案、5 人新媒体团队、37 篇新华社稿件。">
+<meta name="description" content="李彭可悦，2027 届网络与新媒体本科。20 个中高端餐饮及连锁品牌全案、5 人新媒体团队、首届学青会 42 人次赛程拍摄、10 篇图片素材稿。">
 <meta name="theme-color" content="#F2ECDF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="李彭可悦 ｜ 品牌策划 · 新媒体 · 影视">
@@ -607,6 +607,29 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
   .modal__panel{max-height:100vh;height:100%;border-radius:0;border:0;}
   .modal__close{position:fixed;top:10px;right:10px;margin:0;float:none;}
 }
+
+/* ---------- 麟一品牌词云 ---------- */
+.bcloud{
+  position:relative;width:100%;
+  height:clamp(340px,42vw,520px);
+  overflow:hidden;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  background:radial-gradient(58% 72% at 50% 44%, rgba(156,74,43,.05) 0%, rgba(156,74,43,0) 68%);
+}
+.bcloud span{
+  position:absolute;left:0;top:0;display:block;white-space:nowrap;
+  font-family:var(--serif);font-weight:600;line-height:1;letter-spacing:.015em;
+  color:var(--ink);transform-origin:center;
+  transition:color .35s var(--ease),transform .35s var(--ease),opacity .35s var(--ease);
+}
+.bcloud span:hover{color:var(--accent);transform:scale(1.05);}
+.bcloud span.alt{color:var(--accent);}
+.bcloud span.alt2{color:var(--olive);}
+.bcloud__note{margin-top:14px;}
+@media(max-width:560px){
+  .bcloud{height:360px;}
+}
 </style>
 </head>
 <body>
@@ -616,6 +639,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
     <a class="brand" href="#top"><b>李彭可悦</b><span>Portfolio</span></a>
     <nav class="nav">
       <a href="#work">作品</a>
+      <a href="#brands">品牌</a>
       <a href="#caps">能力</a>
       <a href="#cv">履历</a>
       <a href="#contact">联系</a>
@@ -633,8 +657,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
         <h1 class="display rv">把生意翻译成内容，<br>把内容做成生意。</h1>
         <ul class="adv rv">
           <li><b>全案策划</b><span>主导 20 个中高端餐饮及连锁品牌全案，覆盖 50+ 家门店；从品牌定位、客群拆解到开业节奏与月度复盘，能把方案跟到落地。</span></li>
-          <li><b>内容运营</b><span>带 5 人新媒体团队，小红书矩阵粉丝增长 150%，平均互动率 5.2%，单篇最高打开率 21%。</span></li>
-          <li><b>媒体采写</b><span>新华社广西分社实习记者，独立采写 37 篇稿件，单篇最高阅读 25 万+；纪录片获 NCDA 广西赛区二等奖。</span></li>
+          <li><b>内容运营</b><span>带 5 人新媒体团队，账号总粉丝量增长 150%，平均互动率提升至行业领先；公众号平均打开率从 12% 提升至 21%。</span></li>
+          <li><b>媒体采写</b><span>新华社广西分社实习记者，首届学青会田径、击剑赛区，独立完成 42 人次赛程拍摄，10 篇图片素材稿获总社官网及客户端采用；纪录片《桥见南宁》获 NCDA 广西区二等奖。</span></li>
           
         </ul>
       </div>
@@ -669,6 +693,24 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
     </div>
   </section>
 
+  <!-- ============ 品牌 ============ -->
+  <section class="sec" id="brands">
+    <div class="wrap">
+      <div class="sechead rv">
+        <div class="sechead__t">
+          <p class="eyebrow">Brands</p>
+          <h2 class="h2">在麟一，服务过的品牌</h2>
+        </div>
+        <p class="sechead__n">02</p>
+      </div>
+      <p class="lead rv" style="max-width:62ch;margin-bottom:clamp(20px,2.4vw,30px)">
+        20 个中高端餐饮及连锁品牌全案，覆盖 50+ 家门店；也做过月度复盘、达人投放与品牌策略。
+      </p>
+      <div class="bcloud rv" id="brandCloud" aria-label="在麟一服务过的品牌词云"></div>
+      <p class="small bcloud__note rv">2026.02 – 2026.11 · 上海麟一文化传媒 · 品牌全案 / 月度复盘 / 达人投放 / 品牌策略</p>
+    </div>
+  </section>
+
   <!-- ============ 能力 ============ -->
   <section class="sec" id="caps">
     <div class="wrap">
@@ -677,7 +719,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
           <p class="eyebrow">Capabilities</p>
           <h2 class="h2">从策略到落地，中间不留空</h2>
         </div>
-        <p class="sechead__n">02</p>
+        <p class="sechead__n">03</p>
       </div>
     </div>
     <div class="wrap">
@@ -694,7 +736,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
           <p class="eyebrow">Experience</p>
           <h2 class="h2">时间线</h2>
         </div>
-        <p class="sechead__n">03</p>
+        <p class="sechead__n">04</p>
       </div>
       <p class="lead rv" style="max-width:58ch;margin-bottom:clamp(24px,3vw,36px)">
         从媒体到综艺现场，再到品牌与新媒体，每一段都留下了可以复用的方法。
@@ -708,6 +750,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
         </div>
       </div>
       <div class="tl rv" id="awards"></div>
+      <p class="small rv" style="margin-top:18px">广西职业师范学院 · 网络与新媒体（2025.09 – 2027.07，专业排名前 10%） · 普通话二级甲等 · 1+X 新媒体运营（中级）</p>
     </div>
   </section>
 
@@ -1019,13 +1062,13 @@ const PROJECTS = [
     id:"taojing-matrix", tag:"新媒体运营", date:"2025.05 – 2025.10",
     title:"小红书矩阵与公众号运营",
     meta:[["公司","景德镇陶鲸文化传播"],["时间","2025.05 – 2025.10"],["角色","新媒体主管（带 5 人）"],["范围","小红书矩阵 · 公众号「陶鲸文化美育研学」"]],
-    summary:"带 5 人从零搭小红书矩阵、重做公众号发布规划：账号总粉丝量增长 150%，3 个月获客 280+ 人。",
+    summary:"带 5 人从零搭小红书矩阵、重做公众号发布规划：账号总粉丝量增长 150%，公众号平均打开率 12%→21%，3 个月获客 280+ 人。",
     images:["taojing-matrix/cover.webp","taojing-matrix/01.webp","taojing-matrix/02.webp","taojing-matrix/03.webp"],
     captions:["小红书账号矩阵","小红书内容与选题","公众号内容：陶鲸文化美育研学"],
     background:"团队刚组建，账号没有稳定的选题与发布节奏——想到什么发什么，数据自然起不来。",
     approach:["先把内容变成可复制的排期：选题库、内容模板、发布节奏。","用标题与封面的 A/B 测试找规律，按数据回淘汰选题方向。","按种草 / 测评 / 团购分层，把内容接到私域与到店。"],
     did:["带 5 人搭建小红书矩阵，定选题库与内容模板。","改公众号的内容与发布规划，做标题、封面、排版的 A/B 测试。","按内容分层接私域与到店。"],
-    results:[["150","%","账号粉丝增长"],["5.2","%","平均互动率"],["21","%","单篇最高打开率"],["280","+","人 3 个月获客"],["34","%","到店成交转化"],["5","人","团队规模"]],
+    results:[["150","%","账号总粉丝增长"],["21","%","公众号平均打开率"],["280","+","人 3 个月获客"],["34","%","到店成交转化"],["5","人","团队规模"],["行业领先","","平均互动率"]],
     retro:"再来一次，我会更早把「爆款」和「转化款」分开管。互动率高的内容往往不带来客户，能带来客户的内容数据反而平淡。"
   },
   {
@@ -1060,37 +1103,48 @@ const PROJECTS = [
     id:"xueqinghui", tag:"内容与传播", date:"2023.09 – 2023.12",
     title:"首届学青会现场报道",
     meta:[["机构","新华社广西分社"],["时间","2023.09 – 2023.12"],["角色","实习记者"],["范围","田径 · 击剑赛区"]],
-    summary:"首届学青会田径、击剑赛区的现场报道，主要负责拍摄；独立完成 42 人次采访、15 篇赛事稿件。",
+    summary:"首届学青会田径、击剑赛区的现场报道，主要负责拍摄；独立完成 42 人次赛程拍摄，产出快讯、特写等图片素材 10 篇，获总社官网及客户端采用。",
     images:["xueqinghui/cover.webp","xueqinghui/01.webp","xueqinghui/02.webp","xueqinghui/03.webp"],
     captions:["学青会击剑 · 女子重剑金牌赛","颁奖时刻","新华网报道：击剑综合","新华网报道：男子重剑个人铜牌赛况"],
     background:"综合性运动会的赛区报道，赛程密集、截稿以小时计，采访资源必须自己抢。",
     approach:["现场采访没有第二次机会：问到什么，就得当场想清楚怎么写。"],
-    did:["负责田径、击剑赛区的现场拍摄与采访，完成 42 人次采访、15 篇赛事稿件。","作为 6 人小组成员，3 日内完成开幕式专题策划，产出 H5 与短视频合集。","独立采写新闻稿 37 篇，单篇最高阅读量超 25 万。"],
-    results:[["37","篇","独立采写新闻稿"],["10","篇","被采用"],["25","万+","单篇最高阅读"],["42","人次","赛事采访"],["15","篇","赛事稿件"]],
+    did:["全程参与首届学青会报道，负责田径、击剑赛区，独立完成 42 人次赛程拍摄，产出快讯、特写等图片素材 10 篇，获总社官网及客户端采用发布。","协同 6 人小组，3 日内完成开幕式专题策划，主导生成 H5 页面及短视频合集，成果获新华社客户端及分社新媒体平台采用。"],
+    results:[["42","人次","赛程拍摄"],["10","篇","图片素材稿"],["6","人","小组协作"],["3","天","开幕式专题"],["H5","","专题页面 / 短视频合集"]],
     retro:"媒体训练给我最硬的东西是「快而不糙」：这一点后来做提案时同样成立——客户给的时间窗口通常只有一次。"
   }
 ];
 
 const CAPS = [
   { n:"01", t:"策略与策划", p:"先做市场调研、竞品拆解与用户画像，定下品牌定位与活动主题，再展开 Big Idea、内容框架与传播路径。把「先策略、后创意」固定成团队顺序，方向性返工明显减少。", tags:["品牌定位","全案策划","竞品分析","活动策划"] },
-  { n:"02", t:"内容与运营", p:"搭过小红书矩阵，也改过公众号的发布规划：定选题库与内容模板、排发布节奏，用标题和封面的 A/B 测试找规律，再把内容接到获客上。粉丝增长 150%、单篇最高打开率 21%。", tags:["小红书矩阵","公众号","选题库","达人对接"] },
+  { n:"02", t:"内容与运营", p:"搭过小红书矩阵，也改过公众号的发布规划：定选题库与内容模板、排发布节奏，用标题和封面的 A/B 测试找规律，再把内容接到获客上。账号总粉丝量增长 150%、公众号平均打开率 12%→21%。", tags:["小红书矩阵","公众号","选题库","达人对接"] },
   { n:"03", t:"制作与执行", p:"现场执行、拍摄与剪辑都能自己上手；舞台、灯光、音响的现场联调由我把控。用大模型写初稿、梳理竞品与舆情，AI 生图出视觉草稿，把选题到可提案初稿的周期压短。", tags:["Photoshop","Premiere","Illustrator","H5 · 短视频"] }
 ];
 
 const TIMELINE = [
   { d:"2026.02 – 2026.11", o:"上海麟一文化传媒", r:"全案策划", n:"主导 20 个中高端餐饮及连锁品牌全案，覆盖 50+ 家门店；对接达人 500+ 人次，按期交付率 98%。" },
-  { d:"2025.05 – 2025.10", o:"景德镇陶鲸文化传播", r:"新媒体主管", n:"带 5 人团队负责小红书矩阵与公众号，账号粉丝增长 150%，3 个月渠道获客 280+ 人。" },
-  { d:"2024.12 – 2025.04", o:"广西乐养物业服务", r:"品牌策划（实习）", n:"策划落地社区文化活动，覆盖 3 个社区、5000+ 人次参与。" },
+  { d:"2025.05 – 2025.10", o:"景德镇陶鲸文化传播", r:"新媒体主管", n:"带 5 人团队负责小红书矩阵与公众号，账号总粉丝量增长 150%，公众号平均打开率 12%→21%，3 个月渠道获客 280+ 人。" },
+  { d:"2024.12 – 2025.04", o:"广西乐养物业服务", r:"品牌策划（实习）", n:"策划落地社区文化活动，覆盖 3 个社区、5000+ 人次参与，品牌好感度提升 23%。" },
   { d:"2024.06 – 2024.09", o:"南京心有林夕文化传媒", r:"执行制片（实习）", n:"综艺《开始跳舞吧》第二季与晚会《后浪之夜》的现场执行。" },
-  { d:"2023.09 – 2023.12", o:"新华社广西分社", r:"实习记者", n:"独立采写 37 篇稿件；负责首届学青会田径、击剑赛区的现场拍摄与报道。" }
+  { d:"2023.09 – 2023.12", o:"新华社广西分社", r:"实习记者", n:"负责首届学青会田径、击剑赛区，独立完成 42 人次赛程拍摄，10 篇图片素材稿获总社官网及客户端采用。" }
 ];
 
 const AWARDS = [
   { d: "2026.04", o: "第三届全国大学生职业规划大赛（广西赛区）", r: "银奖", n: "就业赛道 · 高教本科生组，广西壮族自治区教育厅主办。" },
-  { d: "2025.08", o: "第 13 届未来设计师 · 全国高校数字艺术设计大赛", r: "广西赛区二等奖", n: "纪录片《桥见南宁》，动画与视频设计，第一作者。" },
-  { d: "2023.11", o: "第九届中国国际「互联网+」大学生创新创业大赛", r: "广西赛区铜奖", n: "项目《非遗传承+现代化商业体系》，项目负责人。" },
-  { d: "2024.09", o: "中国国际大学生创新大赛（2024）", r: "广西赛区铜奖", n: "项目《稻润硅源》，项目负责人。" }
+  { d: "2025.08", o: "未来设计师 · 全国高校数字艺术设计大赛", r: "广西区二等奖", n: "纪录片《桥见南宁》，导演 / 文案。" },
+  { d: "2024.11", o: "中国大学生创新创业大赛（2024）", r: "广西区铜奖", n: "负责人 / 项目开创。" },
+  { d: "2023.11", o: "中国大学生创新创业大赛（2023）", r: "广西区铜奖", n: "负责人 / 项目开创。" }
 ];
+
+/* ---------- 麟一期间服务过的品牌（字号只作视觉层次，不代表项目大小） ---------- */
+const BRANDS = [
+  ["甬悦小馆",5],["甬悦柒鲜",5],["宴春藏",5],["伙靠",5],["桜华",5],
+  ["伴月楼",4],["大名牛记",4],["岭小鲜",4],["笼光满面",4],["河边姑娘",4],["合集鲜",4],["晶钻到家",4],["牧都冰煮羊",4],["KIRILLITSA",4],["FATHOM",4],
+  ["天府谭鱼头",3],["福禄居",3],["五味泰",3],["Hi.yaki",3],["东北大院",3],["蔡五爷",3],
+  ["味庭",2],["财神·满福",2],["壶逗",2],["石头爷爷",2],["叶榕树下",2],["恋椒儿香",2],["海小湘",2],
+  ["上座·广富林",1],["段氏龙虾",1],["炭序",1],["邦咖 BONKA",1],["锦庐·东海尊鲜",1],["好慷在家",1]
+];
+
+
 
 /* ============================================================ */
 const $ = (s, r = document) => r.querySelector(s);
@@ -1164,6 +1218,68 @@ const row = it => `
 
 $("#timeline").innerHTML = TIMELINE.map(row).join("");
 $("#awards").innerHTML = AWARDS.map(row).join("");
+
+/* ---------- 词云排版：螺旋排布 + 防重叠，窗口大小变化时重排 ---------- */
+(function(){
+  const host = $("#brandCloud");
+  if (!host) return;
+  const base = {1:15, 2:20, 3:27, 4:36, 5:47};
+  function layout(){
+    const W = host.clientWidth;
+    if (!W) return;
+    const scale = W < 520 ? .62 : W < 800 ? .8 : 1;
+    const pad = Math.max(2, 5 * scale);
+    host.innerHTML = "";
+    const list = BRANDS.map((b, i) => ({ name: b[0], w: b[1], i }))
+      .sort((a, b) => b.w - a.w || b.name.length - a.name.length);
+    const placed = [];
+    let maxY = 0, minY = 1e9;
+    const cx = W / 2, cy = 250 * scale;
+    list.forEach((it, k) => {
+      const el = document.createElement("span");
+      el.textContent = it.name;
+      el.style.fontSize = (base[it.w] * scale).toFixed(1) + "px";
+      el.style.opacity = it.w === 1 ? ".72" : (it.w === 2 ? ".86" : "1");
+      if (it.w === 5 && k % 4 === 1) el.className = "alt";
+      else if (it.w === 4 && k % 6 === 2) el.className = "alt2";
+      el.style.visibility = "hidden";
+      host.appendChild(el);
+      const w = el.getBoundingClientRect().width;
+      const h = el.getBoundingClientRect().height;
+      let spot = null;
+      for (let t = 0; t < 4000; t++) {
+        const ang = t * 0.21;
+        const rad = 4.6 * scale * Math.sqrt(t);
+        const x = cx + rad * Math.cos(ang) * 1.42 - w / 2;
+        const y = cy + rad * Math.sin(ang) - h / 2;
+        if (x < 2 || x + w > W - 2 || y < 2) continue;
+        const r = { x: x - pad, y: y - pad, w: w + pad * 2, h: h + pad * 2 };
+        let hit = false;
+        for (let q = 0; q < placed.length; q++) {
+          const p = placed[q];
+          if (r.x < p.x + p.w && r.x + r.w > p.x && r.y < p.y + p.h && r.y + r.h > p.y) { hit = true; break; }
+        }
+        if (!hit) { spot = { x, y }; break; }
+      }
+      if (!spot) spot = { x: 2, y: maxY + 8 };
+      el.style.left = spot.x.toFixed(1) + "px";
+      el.style.top = spot.y.toFixed(1) + "px";
+      el.style.visibility = "visible";
+      placed.push({ x: spot.x - pad, y: spot.y - pad, w: w + pad * 2, h: h + pad * 2 });
+      if (spot.y < minY) minY = spot.y;
+      if (spot.y + h > maxY) maxY = spot.y + h;
+    });
+    const shift = minY < 24 ? 24 - minY : 0;
+    if (shift) {
+      Array.from(host.children).forEach(el => { el.style.top = (parseFloat(el.style.top) + shift) + "px"; });
+      maxY += shift;
+    }
+    host.style.height = Math.ceil(maxY + 26) + "px";
+  }
+  layout();
+  let timer = 0;
+  window.addEventListener("resize", () => { clearTimeout(timer); timer = setTimeout(layout, 180); });
+})();
 
 /* ---------- 弹窗 ---------- */
 const modal = $("#modal"), panel = $("#panel"), track = $("#mTrack");
